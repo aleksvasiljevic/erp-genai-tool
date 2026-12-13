@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "uc-001",
+    "taetigkeit": "folien",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "KI erzeugt kundengerichtete Inhalte wie Präsentationen und Berichte, damit sich Berater auf strategische Arbeit konzentrieren.",
+    "beschreibung": "KI erzeugt kundengerichtete Inhalte wie Präsentationen und Berichte, damit sich Berater auf strategische Arbeit konzentrieren.",
+    "tool": "GPT-Modelle von OpenAI (laut Quelle)",
+    "mehrwert": "Kein Messwert angegeben. Laut Quelle weniger Zeit für manuelle Datenanalyse bei höherer Effizienz.",
+    "quelle": "Pattanayak, S. K. (2023). The Impact of Generative AI on Business Consulting Engagements: A New Paradigm for Client Interaction and Value Creation. International Journal of All Research Education and Scientific Methods (IJARESM), 11(6), 1378–1389."
+  },
+  {
+    "id": "uc-002",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Anforderungen aus Dokumenten, E-Mails und Protokollen auslesen",
+    "beschreibung": "Natural Language Processing zieht Anforderungen aus Dokumenten, E-Mails und Meeting-Protokollen und erkennt Widersprüche. Die Quelle nennt hier NLP, nicht ausdrücklich generative KI. Beratern werden außerdem Module und Abläufe vorgeschlagen.",
+    "tool": "NLP (kein Tool genannt)",
+    "mehrwert": "Bessere Konsistenz der Anforderungen (Tab. 3). Für diesen Schritt kein Zahlenwert.",
+    "quelle": "Azab, A. E., Darwish, N. R. & Hefny, H. A. (2024). AI-assisted Framework for Improving Open-Source ERP Implementation Processes. University of Bahrain (Preprint)."
+  },
+  {
+    "id": "uc-003",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Technische Dokumentation und Schulungsmaterial erzeugen",
+    "beschreibung": "Generative KI erstellt technische Dokumentation sowie Schulungsmaterial und Tutorials bei der Einführung eines ERP-Systems.",
+    "tool": "Generative KI-Werkzeuge, KI-Assistenten (kein Produkt genannt)",
+    "mehrwert": "Entwicklungsaufwand ca. 40 % geringer (generative Werkzeuge, Abschn. 4.B). Schulungsdauer ca. 70 % geringer (KI-Assistenten allgemein, Tab. 1). Vergleich mit historischen Projekten, keine Kontrollgruppe.",
+    "quelle": "Azab, A. E., Darwish, N. R. & Hefny, H. A. (2024). AI-assisted Framework for Improving Open-Source ERP Implementation Processes. University of Bahrain (Preprint)."
+  },
+  {
+    "id": "uc-008",
+    "taetigkeit": "email",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "GenAI entwirft E-Mails und Nachrichten",
+    "beschreibung": "Projektmanager und Berater nutzen GenAI, um E-Mails und Rundnachrichten zu entwerfen und Schreibblockaden zu überwinden. Die Ergebnisse müssen laut Quelle deutlich überarbeitet werden.",
+    "tool": "ChatGPT, Microsoft Copilot (laut Quelle)",
+    "mehrwert": "Kein Messwert angegeben. Nennung durch 2 von 12 Befragten, Ergebnisse brauchen erhebliche Nacharbeit.",
+    "quelle": "Sainio, K., Kettunen, P. & Abrahamsson, P. (2026). Realising the Role of Generative AI Among Project Management Professionals. e-Informatica Software Engineering Journal, 20(1), 260104."
+  },
+  {
+    "id": "uc-009",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "GenAI erstellt Dokumentationsvorlagen und Prozessanleitungen",
+    "beschreibung": "GenAI erzeugt Dokumentenvorlagen, Checklisten und Prozessanweisungen für Projekte. Die Ergebnisse werden menschlich geprüft.",
+    "tool": "ChatGPT, Claude, Microsoft Copilot (laut Quelle)",
+    "mehrwert": "Kein Messwert angegeben. Nennung durch 2 von 12 Befragten (ein Befragter nutzt es besonders umfangreich).",
+    "quelle": "Sainio, K., Kettunen, P. & Abrahamsson, P. (2026). Realising the Role of Generative AI Among Project Management Professionals. e-Informatica Software Engineering Journal, 20(1), 260104."
+  },
+  {
+    "id": "uc-010",
+    "taetigkeit": "workshop",
+    "kiAufgabe": "Klassifikation",
+    "titel": "GenAI sortiert und gruppiert Workshop-Ergebnisse",
+    "beschreibung": "KI-Funktionen in Whiteboard- und Miro-Werkzeugen ordnen Ideen aus Workshops in Gruppen, damit die Auswertung schneller geht.",
+    "tool": "Miro AI (laut Quelle)",
+    "mehrwert": "Laut Quelle deutlich weniger Bearbeitungszeit (früher 30 bis 60 Minuten). Einzelaussage aus Interviews.",
+    "quelle": "Sainio, K., Kettunen, P. & Abrahamsson, P. (2026). Realising the Role of Generative AI Among Project Management Professionals. e-Informatica Software Engineering Journal, 20(1), 260104."
+  },
+  {
+    "id": "uc-011",
+    "taetigkeit": "workshop",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "GenAI erstellt Maßnahmenlisten aus Meeting-Transkripten",
+    "beschreibung": "Aus Transkripten von Meetings und Workshops erzeugt GenAI Aktionspunkte und Notizen. Laut Quelle ist das Ergebnis teils besser als manuell erstellte Listen, muss aber geprüft werden.",
+    "tool": "Microsoft-Werkzeuge (laut Quelle)",
+    "mehrwert": "Kein Messwert angegeben. Einzelaussage (1 von 12 Befragten).",
+    "quelle": "Sainio, K., Kettunen, P. & Abrahamsson, P. (2026). Realising the Role of Generative AI Among Project Management Professionals. e-Informatica Software Engineering Journal, 20(1), 260104."
+  },
+  {
+    "id": "uc-012",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Vage Tickets mit Code-Wissen anreichern",
+    "beschreibung": "Ein Assistent lädt den Kern eines Code-Repositorys in das Kontextfenster eines Sprachmodells und vergleicht unvollständige Tickets damit. Er deckt Unklarheiten und Randfälle auf und ergänzt Hinweise für Entwickler.",
+    "tool": "Gemini 1.5 Pro mit Context Caching (ERPNext, Odoo u. a.)",
+    "mehrwert": "32,1 % weniger Code-Zeilen durch Rauschfilterung. 79 % geringere Kosten je Folgeabfrage durch Caching (4,25 auf 1,06 US-Dollar).",
+    "quelle": "Surk et al. (2026). Applied Sciences, 16, 2801."
+  },
+  {
+    "id": "uc-013",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Produktdokumentation gegen regulatorische Anforderungen abgleichen",
+    "beschreibung": "Eine RAG-Pipeline gleicht Produktdokumentation und Jira-Tickets mit regulatorischen Anforderungen ab und liefert je Punkt einen Konformitätsstatus mit zitiertem Nachweis.",
+    "tool": "Gemini 2.5 Pro über SAP AI Core SDK, FAISS, LangChain (SAP Sustainability Control Tower)",
+    "mehrwert": "21 von 30 Audits auf dem Testset korrekt.",
+    "quelle": "Kormann et al. (2026). Exploring GenAI for Regulatory Requirements Traceability: Lessons from Sustainability Software. IEEE RE 2026."
+  },
+  {
+    "id": "uc-014",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "User Stories, Akzeptanzkriterien und Datenmodelle erzeugen",
+    "beschreibung": "Berater nutzen Prompt-Vorlagen, um aus Prozessbeschreibungen und Notizen User Stories, Akzeptanzkriterien und Datenmodell-Entwürfe für Low-Code-Projekte zu erzeugen.",
+    "tool": "ChatGPT-4o mit Thinkwise-Richtlinien (Low-Code-Berater fizor)",
+    "mehrwert": "Mehr als 50 % positive Nutzungsabsicht (Selbstauskunft). Zeitwerte nicht genannt.",
+    "quelle": "Spijkman et al. (2025). LLM-Assisted Requirements Engineering in Agile MDD: Industry Insights and Validation. IEEE RE."
+  },
+  {
+    "id": "uc-015",
+    "taetigkeit": "workshop",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Anforderungen live aus Workshop-Transkripten gewinnen",
+    "beschreibung": "Zwei Agenten-Teams (Extraktor und Prüfer) verarbeiten Transkripte von Anforderungsworkshops und erzeugen ein konsistentes Dokument mit dem Umfang des Minimalprodukts.",
+    "tool": "MARARE-Framework (GPT-4o, Llama 3.1, Mistral-7B)",
+    "mehrwert": "Abdeckung 80,0 ± 11,2 %, semantische Ähnlichkeit 0,86, Halluzinationsrate 14,3 % in 5 Test-Meetings.",
+    "quelle": "Sami et al. (2026). From Business Meetings to Requirement Artifacts: An Agentic AI Approach with MARARE. ACM AGENT 2026."
+  },
+  {
+    "id": "uc-016",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Nachfragen zu unvollständigen Spezifikationen erzeugen",
+    "beschreibung": "Ein RAG-System findet unvollständige Anforderungen in Spezifikationen und formuliert Nachfragen, die Berater im Kundengespräch nutzen können.",
+    "tool": "GPT-3.5-Turbo und Mistral-7B mit RAG (PURE-Datensatz)",
+    "mehrwert": "Precision 0,87, Recall 0,79 (ChatGPT). 76 % der Fragen als nützlich bewertet.",
+    "quelle": "Rejithkumar et al. (2024). Probing with Precision: Probing Question Generation for Architectural Information Elicitation. MO2RE-Workshop."
+  },
+  {
+    "id": "uc-017",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Unstrukturierte Anforderungen nach ISO 29148 standardisieren",
+    "beschreibung": "Eine dreiphasige Pipeline überführt vage Kundenanforderungen anhand von 42 INCOSE-Regeln in normkonforme Anforderungssätze.",
+    "tool": "ISOprep-Pipeline mit Claude Opus 4.6",
+    "mehrwert": "BERTScore 0,92. Perplexität von 168,5 auf 87,8.",
+    "quelle": "Schiller & Seibel (2026). ISOprep: an LLM-driven pipeline. DESIGN 2026."
+  },
+  {
+    "id": "uc-018",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Systemanforderungen aus Stakeholder-Gesprächen ableiten",
+    "beschreibung": "Ein dreistufiges Verfahren filtert anforderungsrelevante Gesprächsbeiträge und erzeugt mit einem Sprachmodell strukturierte Anforderungen.",
+    "tool": "RECOVER (FastText mit SVC, Llama 2 7B)",
+    "mehrwert": "Recall 86,6 % bei der Filterung. BLEU 78,8 % auf Dialogebene.",
+    "quelle": "Voria et al. (2025). RECOVER: Toward Requirements Generation From Stakeholders Conversations. IEEE Transactions on Software Engineering, 51(6)."
+  },
+  {
+    "id": "uc-019",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Nutzerfeedback nach dem Kano-Modell priorisieren",
+    "beschreibung": "Nutzerfeedback wird gefiltert, mit Ontologiewissen angereichert und in Kano-Kategorien für die Backlog-Priorisierung eingeordnet.",
+    "tool": "KD-BERT mit GPT-4-Turbo im Active-Learning-Verfahren",
+    "mehrwert": "Über 92 % Extraktionsgenauigkeit. Macro-F1 von 0,835 auf 0,954.",
+    "quelle": "Almoqren et al. (2026). KD-BERT: A Knowledge-Driven BERT Framework for Few-Shot Requirement Classification and Kano-Based Prioritization. Electronics (MDPI)."
+  },
+  {
+    "id": "uc-020",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Änderungsanfragen in Change Orders überführen",
+    "beschreibung": "Ein Workflow verarbeitet Logs, Strukturdaten und E-Mails, erkennt betroffene Baugruppen und erzeugt Change-Order-Payloads für PLM- und ERP-Schnittstellen.",
+    "tool": "Generative PLM (GPT-4o, Llama-3-8B), ERP/PLM-REST-APIs",
+    "mehrwert": "96,2 % Schema-Genauigkeit. Durchlaufzeit von mehreren Tagen auf 14,8 Sekunden.",
+    "quelle": "Rahman & Rahman (2026). American Journal of Interdisciplinary Studies."
+  },
+  {
+    "id": "uc-021",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "Auditierbare KI-Skills im ERP-Change-Management",
+    "beschreibung": "Versionierte KI-Skills prüfen Traceability, Transportrisiken und Vorfallsursachen im ERP-Umfeld. Jeder Lauf erzeugt einen Nachweis mit SHA-256-Hash.",
+    "tool": "Skill-Framework (CLI, Eclipse/ADT) im SAP/ABAP-Umfeld",
+    "mehrwert": "100 % Auditierbarkeit durch SHA-256. Zeitersparnis nicht genannt.",
+    "quelle": "Banka et al. (2026). Closing the Governance Gap."
+  },
+  {
+    "id": "uc-022",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Technische Spezifikationen aus Fachkonzepten in Prompt-Stufen erzeugen",
+    "beschreibung": "Statt eines Freitext-Prompts übersetzt eine sechsstufige Prompt-Kette Fachkonzepte in Schnittstellenspezifikationen. Zwischen den Stufen prüfen Experten die Teilergebnisse.",
+    "tool": "GitHub Copilot (GPT-4.1/5, Claude Sonnet 4), Azure DevOps, Confluence",
+    "mehrwert": "Aufwand von 793 auf 300 Stunden (-62,2 %). Genauigkeit 74,3 %. Zufriedenheit 3,7 von 5.",
+    "quelle": "Dhingra et al. (2026). A Chain-of-Thought Prompt Engineering Framework for Automated Technical Specification Generation in Enterprise Integration. IEEE Access."
+  },
+  {
+    "id": "uc-023",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Jira-Tickets und Sprint-Berichte per Chat steuern",
+    "beschreibung": "Ein KI-Chatbot in Microsoft Teams legt Tickets an, aktualisiert sie und erstellt Berichte per Alltagssprache.",
+    "tool": "Microsoft Copilot Studio, Teams, Power Automate, Power BI, Jira API",
+    "mehrwert": "Aufwand je Ticket von 4,2 auf 2,1 Minuten (-50 %). Wochenbericht von 45 auf unter 10 Minuten.",
+    "quelle": "Hassen & Bellaaj (2026). Optimizing Agile Project Management with a Copilot Extension for Jira. Procedia Computer Science."
+  },
+  {
+    "id": "uc-024",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Architekturdiagramme aus Backlog-Tickets rekonstruieren",
+    "beschreibung": "Eine fünfstufige Prompt-Kette liest agile Tickets und erzeugt daraus C4-Architekturdiagramme, um Abweichungen vom Code zu erkennen.",
+    "tool": "GPT-5.1, Azure DevOps REST API, PlantUML",
+    "mehrwert": "Von Stunden auf Minuten (Selbstauskunft). Prozentwerte nicht genannt.",
+    "quelle": "Storck et al. (2026). Recovering Software Architecture Intent from Historical Work Items using Generative AI. ACM AISM 2026."
+  },
+  {
+    "id": "uc-026",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Freitext-Anforderungen in UML-Modelle und Code-Gerüste überführen",
+    "beschreibung": "Eine Verifier-Optimizer-Schleife strukturiert Freitext-Anforderungen, leitet UML-Diagramme ab und erzeugt Java-Gerüste.",
+    "tool": "VeriGen (GPT-3.5 API, PlantUML)",
+    "mehrwert": "End-to-End-Genauigkeit 88,0 % gegenüber 46,8 %. Halluzinationen von 99,8 % auf 6,1 %.",
+    "quelle": "Ahmed et al. (2026). VeriGen. IEEE Access."
+  },
+  {
+    "id": "uc-027",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Selbstheilende Testskripte im ERP-System",
+    "beschreibung": "Ein Modell erzeugt Testskripte aus Quellcode und User Stories und passt sie bei Änderungen der Oberfläche selbst an.",
+    "tool": "AutoScriptAI (GPT-4/Llama-3, Selenium, Jenkins) in einem ERP-System",
+    "mehrwert": "Ersterstellung über 70 % schneller. Wartung von 200 bis 250 auf unter 40 Stunden je Sprint. Erfolgsquote von 70 auf 95 %.",
+    "quelle": "Takkalapally & Domala (2024). AutoScriptAI. American International Journal of Computer Science and Technology."
+  },
+  {
+    "id": "uc-028",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Stakeholder-Interviews in Anforderungsdokumente und Epics überführen",
+    "beschreibung": "Sprachmodelle übersetzen Interviews in Produktanforderungen, Jira-Epics und Prompts für Entwickler.",
+    "tool": "Unified AI-SDLC Framework (LLMs, Voice Agents, Jira)",
+    "mehrwert": "15 % Effizienz bei der Roadmap-Planung für ERP-Werkzeuge. Rund 13 Mio. US-Dollar Inventareinsparung. Zeitwerte nicht genannt.",
+    "quelle": "Thakkar (2026). A Unified Framework for Integrating Generative AI Across the Agile SDLC. International Journal of Humanities and Information Technology."
+  },
+  {
+    "id": "uc-029",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Agentische Freigabeprüfung für ERP-Releases",
+    "beschreibung": "Fünf KI-Agenten erstellen Auswirkungsanalysen und risikobasierte Testpläne. Danach prüfen feste Kontrollen, und eine Person gibt frei.",
+    "tool": "Kubernetes-DevSecOps-Pipeline mit fünf Agenten",
+    "mehrwert": "Fehlererkennung 100 % (18 von 18) gegenüber 94,4 %. Testaufwand -58,3 %. Zusatzzeit 190,8 Sekunden je Release.",
+    "quelle": "Gangaiah (2026). Agentic SDLC Automation for ERP Release Readiness."
+  },
+  {
+    "id": "uc-030",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Anforderungsspezifikationen mit Prompt-Mustern erzeugen",
+    "beschreibung": "Persona- und Template-Muster erzeugen aus Ideen strukturierte Anforderungsspezifikationen, ein zweiter Prompt prüft die Vollständigkeit.",
+    "tool": "ChatGPT (GPT-4)",
+    "mehrwert": "62 % der Experten (n=87) halten die Spezifikationen für realistisch.",
+    "quelle": "Mattukat et al. (2026). Can ChatGPT Generate Realistic Synthetic System Requirement Specifications?"
+  },
+  {
+    "id": "uc-031",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Strukturierte Testfälle mit RAG und LoRA erzeugen",
+    "beschreibung": "Aus Anforderungen und User Stories entstehen JSON-Testfälle, unterstützt durch Beispiele aus Jira und Zephyr.",
+    "tool": "FLAN-T5 mit LoRA, FAISS, Jira/Zephyr",
+    "mehrwert": "BLEU 0,59, ROUGE-L 0,81, Halluzinationsrate 1,7 %, 6,27 Sekunden je Testfall.",
+    "quelle": "Ajmire & Thakare (2026). A Retrieval-Augmented LoRA-Tuned LLM Framework for Structured Software Test Case Generation. Discover Computing."
+  },
+  {
+    "id": "uc-032",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Akzeptanztests aus Geschäftsregeln erzeugen",
+    "beschreibung": "Ein Sprachmodell filtert testbare Regeln, ein SMT-Solver erzeugt daraus Testdaten und Testfälle.",
+    "tool": "LLM4Fin (Mengzi, LLaMA-2-7B, Z3)",
+    "mehrwert": "Szenario-Abdeckung bis 98,18 %. 7 Sekunden statt über 20 Minuten je Aufgabe.",
+    "quelle": "Xue et al. (2024). LLM4Fin: Fully Automating LLM-Powered Test Case Generation for FinTech Software Acceptance Testing. ACM ISSTA 2024."
+  },
+  {
+    "id": "uc-033",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Governance für KI-gestützte Qualitätssicherung",
+    "beschreibung": "Ein Vier-Schichten-Modell ordnet Risiken zu, bringt Geschäftsregeln in den Prompt, prüft Ergebnisse und führt Prüfpfade.",
+    "tool": "GAQAGF (Retail, Finanz, Telekommunikation)",
+    "mehrwert": "Abdeckung +39 Prozentpunkte. Aufwand -55 %. Halluzinationen -88 %.",
+    "quelle": "Nair (2026). Generative AI in Enterprise Quality Assurance."
+  },
+  {
+    "id": "uc-034",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Geschäftsprozess-Tests mit Graphmodell und Sprachmodell",
+    "beschreibung": "Ein Sprachmodell versteht die Anforderungen, ein Graph-Algorithmus steuert die Pfade, Pairwise-Testing reduziert Datenkombinationen.",
+    "tool": "IntelliTest (Gemini 2.5 Flash)",
+    "mehrwert": "Boundary Value Coverage über 88 %, State Transition Coverage über 95 %, 1,41 bis 1,82 US-Dollar je Test-Suite.",
+    "quelle": "Trong et al. (2026). A Business Process-Centric Approach for LLM-Driven Functional Test Generation. IEEE Access."
+  },
+  {
+    "id": "uc-036",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Selbstheilende UI-Tests und visuelle Regressionstests",
+    "beschreibung": "KI-Werkzeuge ersetzen gebrochene UI-Lokatoren automatisch und vergleichen Bildschirmfotos mit Basisbildern.",
+    "tool": "Parasoft Selenic, SmartBear VisualTest",
+    "mehrwert": "Selenic reparierte 5 von 5 Lokatoren. VisualTest erkannte 9 von 9 visuellen Abweichungen.",
+    "quelle": "Garousi et al. (2025). AI-Powered Software Testing Tools: A Systematic Review and Empirical Assessment of Their Features and Limitations."
+  },
+  {
+    "id": "uc-037",
+    "taetigkeit": "schulung",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Schulungs- und Fehlerdiagnose-Assistent für ERP-Anwender",
+    "beschreibung": "Ein hybrider Assistent prüft den Systemzustand über Schnittstellen und erklärt Fehler mit Schritt-für-Schritt-Anleitungen.",
+    "tool": "Bot Libre, Java-REST/RFC, SAP S/4HANA",
+    "mehrwert": "Pilot mit 33 Studenten und 3.542 Aufrufen. Prozentwerte nicht genannt.",
+    "quelle": "Gillespie & Sperling (2026). Integration is Key: Designing AI-Based Teaching Assistants for ERP Education. Springer LNBIP."
+  },
+  {
+    "id": "uc-038",
+    "taetigkeit": "schulung",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Sprach-Interface für ERP-Datenabfragen",
+    "beschreibung": "Ein Agentic-RAG-System ersetzt Menüwege durch natürliche Sprache und verkürzt den Ablauf von 5 auf 2 Schritte.",
+    "tool": "Chainlit, FastAPI, Odoo 18",
+    "mehrwert": "Passraten 85 bis 95 %. Zufriedenheit 4,33 von 5. SUS 66,67. Abfragen von 20 bis 45 Minuten auf Sekunden.",
+    "quelle": "Pookduang & Chansanam (2026). Bridging ERP Complexity Through Retrieval-Augmented Generation. Computers (MDPI)."
+  },
+  {
+    "id": "uc-039",
+    "taetigkeit": "schulung",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "RAG-Copilot zur Entlastung bei ERP-Standardaufgaben",
+    "beschreibung": "Ein Copilot verbindet ERP-Daten und Handbücher und führt Anwender Schritt für Schritt durch Aufgaben.",
+    "tool": "Retrieval-Engine mit LLM im ERP",
+    "mehrwert": "Bearbeitungszeit -20 bis -40 %. Fehlerrate -15 bis -30 %.",
+    "quelle": "Samuel (2026). Retrieval-Augmented LLM Copilots for ERP Tasks and Cognitive Load Reduction."
+  },
+  {
+    "id": "uc-040",
+    "taetigkeit": "schulung",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Wissenskarten-gestützter Support-Assistent",
+    "beschreibung": "Anfragen werden Themen zugeordnet, Antworten kommen nur aus passenden Dokumenten, unklare Fälle gehen an Menschen.",
+    "tool": "GigaChat, ChatGPT, Knowledge Map",
+    "mehrwert": "Antwortgenauigkeit von 55 % auf 90 %.",
+    "quelle": "Suleykin & Panfilov (2024). Smart Technical Support System Development Using Knowledge Map-Aided Approach. IEEE."
+  },
+  {
+    "id": "uc-041",
+    "taetigkeit": "schulung",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Multi-Agenten-Konversationsschnittstelle für ERP",
+    "beschreibung": "Fachspezifische Agenten übersetzen Sprache in SQL-Abfragen und führen Prüfungen aus.",
+    "tool": "GPT-4, DeepSeek, Qwen, Claude-V3, NL2SQL",
+    "mehrwert": "90,3 % der Prüfkriterien bestanden (28 von 31). Routing 100 %. 6,0 Sekunden je Anfrage.",
+    "quelle": "Assidiqi et al. (2026). Conversational Enterprise Management Through Agentic AI. Applied Artificial Intelligence."
+  },
+  {
+    "id": "uc-042",
+    "taetigkeit": "schulung",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Rollenwandel von Beratern im SAP-BTP-Umfeld",
+    "beschreibung": "Berater nutzen generative KI für Routineaufgaben und verlagern ihre Arbeit auf Prompt-Gestaltung, Qualitätsprüfung und Enablement.",
+    "tool": "SAP BTP, Joule, GitHub Copilot, ChatGPT",
+    "mehrwert": "Bis zu 55 % schnellere Aufgaben (zitierter Literaturwert). Eigene Zahlen nicht genannt.",
+    "quelle": "Unger et al. (2026). The Impact of Artificial Intelligence on Enterprise Software User Roles. arXiv."
+  },
+  {
+    "id": "uc-043",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Informationen suchen, schreiben und zusammenfassen mit einem KI-Assistenten",
+    "beschreibung": "Ein KI-Assistent sucht Informationen in den Dateien der Nutzer, entwirft Texte und fasst Inhalte zusammen.",
+    "tool": "Microsoft 365 Copilot (laut Quelle)",
+    "mehrwert": "29 % schneller bei Suchen, Schreiben und Zusammenfassen (Laborexperiment mit Microsoft-Mitarbeitern).",
+    "quelle": "Microsoft (2023). Work Trend Index Special Report: What Can Copilot’s Earliest Users Teach Us About Generative AI at Work? Microsoft."
+  },
+  {
+    "id": "uc-044",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "Wissen per KI abrufen und die Antworten gezielt prüfen",
+    "beschreibung": "Wissensarbeiter holen Wissen und Marktinformationen per Chatbot und prüfen die Antworten anschließend gegen externe Quellen. Der Aufwand verschiebt sich vom Suchen zum Prüfen.",
+    "tool": "ChatGPT, Microsoft Copilot, Gemini (laut Quelle genutzte Werkzeuge)",
+    "mehrwert": "72 % berichten weniger Aufwand beim Wissensabruf (Selbstauskunft, 319 Wissensarbeiter). Der Prüfaufwand steigt.",
+    "quelle": "Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R. & Wilson, N. (2025). The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers. CHI ’25. https://doi.org/10.1145/3706598.3713778"
+  },
+  {
+    "id": "uc-045",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Lösungsideen für eine offene Aufgabe von der KI entwickeln lassen",
+    "beschreibung": "Ein Sprachmodell entwickelt Lösungsvorschläge für eine reale Aufgabe (Ideen für eine Kreislaufwirtschaft), die externe Bewerter nach Machbarkeit, Wert und Neuheit beurteilen.",
+    "tool": "GPT-4 (laut Quelle)",
+    "mehrwert": "KI-Lösungen bei Machbarkeit sowie finanziellem und ökologischem Wert besser bewertet, menschliche Lösungen bei Neuheit (300 Bewerter, 3.900 Bewertungen).",
+    "quelle": "Boussioux, L., Lane, J. N., Zhang, M., Jacimovic, V. & Lakhani, K. R. (2024). The Crowdless Future? Generative AI and Creative Problem-Solving. Organization Science, 35(5), 1589–1607. https://doi.org/10.1287/orsc.2023.18430"
+  },
+  {
+    "id": "uc-046",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "KI als Sparringspartner bei Aufgaben außerhalb des eigenen Könnens",
+    "beschreibung": "Berater lösen mit einem KI-Assistenten Aufgaben, die über ihre Fachkenntnis hinausgehen, und nutzen ihn beim Modellieren auch zum Ideenaustausch.",
+    "tool": "Enterprise ChatGPT mit GPT-4 und Advanced Data Analysis (laut Quelle)",
+    "mehrwert": "86 % des Vergleichswerts der Data Scientists, 49 Prozentpunkte mehr als ohne KI, rund 10 % schneller als die Data Scientists (480 Berater, kontrollierter Versuch).",
+    "quelle": "Sack, D., Krayer, L., Wiles, E., Abbadi, M., Awasthi, U., Kennedy, R., Arnolds, C. & Candelon, F. (2024). GenAI Doesn’t Just Increase Productivity. It Expands Capabilities. BCG, 05.09.2024."
+  },
+  {
+    "id": "uc-047",
+    "taetigkeit": "email",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "E-Mails zusammenfassen und weniger Einzelmails lesen",
+    "beschreibung": "Ein Assistent in Outlook fasst E-Mails zusammen, die Nutzer lesen weniger einzelne Mails. Die Autoren vermuten die Zusammenfassungsfunktion als Ursache.",
+    "tool": "Microsoft 365 Copilot in Outlook (laut Quelle)",
+    "mehrwert": "11 % weniger gelesene Einzelmails und 4 % weniger Zeit mit E-Mails, in einigen Organisationen bis zu 20 bis 25 % (randomisierter Versuch, über 6.000 Beschäftigte).",
+    "quelle": "Jaffe, S., Parikh Shah, N., Butler, J., Farach, A., Cambon, A., Hecht, B., Schwarz, M. & Teevan, J. (Hrsg.) (2024). Generative AI in Real-World Workplaces: The Second Microsoft Report on AI and Productivity Research. Microsoft Research."
+  },
+  {
+    "id": "uc-048",
+    "taetigkeit": "workshop",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "Verpasstes Meeting mit der KI nachholen",
+    "beschreibung": "Ein Assistent in Teams fasst die Aufzeichnung eines Meetings zusammen, damit verpasste Inhalte schnell nachgeholt werden.",
+    "tool": "Copilot in Microsoft Teams (laut Quelle)",
+    "mehrwert": "Verpasstes Meeting fast 4-mal schneller nachgeholt (Laborexperiment mit Microsoft-Mitarbeitern).",
+    "quelle": "Microsoft (2023). Work Trend Index Special Report: What Can Copilot’s Earliest Users Teach Us About Generative AI at Work? Microsoft."
+  },
+  {
+    "id": "uc-049",
+    "taetigkeit": "konfiguration",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Feldzuordnung bei der Migration nach S/4HANA vorschlagen und abgleichen",
+    "beschreibung": "Generative KI ordnet Felder aus Altsystemen den Feldern in S/4HANA zu und unterstützt den Abgleich, den Berater sonst von Hand prüfen.",
+    "tool": "Nicht angegeben (PDF lag nicht vor, Angaben aus der Quellenbewertung)",
+    "mehrwert": "Prüfaufwand von 42 auf 5 Stunden je 1.000 Felder (laut Quelle simuliert).",
+    "quelle": "Kavuri, S. (2025). Generative AI for Data Mapping: Evaluating AI-Assisted Approaches to Legacy-to-S/4HANA Field Reconciliation. International Journal of Engineering & Extended Technologies Research (IJEETR)."
+  },
+  {
+    "id": "uc-050",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Wirkung von GenAI auf agile Entwicklungsteams messen",
+    "beschreibung": "Drei agile Teams einer Technologieberatung werden 13 Monate begleitet. Telemetrie aus GitHub/GitLab und eine Umfrage unter 21 Entwicklern zeigen die Wirkung auf Leistung und Effizienz. Es sind Entwicklerteams, keine funktionalen Berater.",
+    "tool": "GitHub Copilot und GPT-Werkzeuge (laut Quelle)",
+    "mehrwert": "Zeit: Erledigte Story Points +59,1 % (Fall J, S. 135); Lieferzeit: ca. 81 % der Befragten positiv (Selbstauskunft, S. 136). Qualität: High-Severity-Issues 1624 → 825 (Tab. 4, S. 135).",
+    "quelle": "Tomaz, R., Guenes, P., Araújo, A. A., Baldassarre, M. T., & Kalinowski, M. (2026). Impacts of Generative AI on Agile Teams' Productivity: A Multi-Case Longitudinal Study. In Proceedings of the 3rd International Conference on AI Foundation Models and Software Engineering (FORGE 2026). ACM. https://doi.org/10.1145/3793655.3793728"
+  },
+  {
+    "id": "uc-051",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "LLM schreibt User Stories und Dokumentation in der IT-Beratung",
+    "beschreibung": "In 14 Interviews mit IT-Beratern und 6 KI-Experten werden zeitaufwendige Beratertätigkeiten gesammelt. Als Machbarkeitsstudie erzeugt ChatGPT-4o aus einem Buchhaltungssystem User Stories. Ein Fachexperte schätzt den Aufwand dafür 80–90 % geringer ein. Keine Messung.",
+    "tool": "ChatGPT-4o (laut Quelle)",
+    "mehrwert": "Zeit: Fachexperte schätzt 80–90 % weniger Aufwand für User Stories (Einschätzung, S. 98).",
+    "quelle": "Jehnert, M., Meyer, C., & Sandkuhl, K. (2025). Interview Study to Determine the Potential of Large Language Model Usage in IT-Consultancy. In Business Information Systems (BIS 2025). Lecture Notes in Business Information Processing. Springer. https://doi.org/10.1007/978-3-031-94193-1_7"
+  },
+  {
+    "id": "uc-052",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "User Stories und Anforderungsspezifikation mit LLM entwerfen",
+    "beschreibung": "In einer IT-Beratung (Fincons Group) erzeugen mehrere Modelle aus Anforderungen User Stories. Analysten bewerten die Ergebnisse und vergleichen sie mit eigenen Entwürfen. Befragt wurde nur ein Analyst.",
+    "tool": "GPT-3.5, GPT-4, Llama (laut Quelle)",
+    "mehrwert": "Zeit: 10–15 % Zeitersparnis beim Entwurf (Eigenschätzung der Analysten, PDF-S. 10). Qualität: User Stories mit Mangel: Analysten 37 %, GPT-4 10 % (Tab. I, PDF-S. 8).",
+    "quelle": "Pasquale, L., Ragone, A., Piemontese, E., & Darban, A. A. (2025). Exploring the Use of LLMs for Requirements Specification in an IT Consulting Company. In 2025 IEEE 33rd International Requirements Engineering Conference (RE). IEEE. https://doi.org/10.1109/RE63999.2025.00045"
+  },
+  {
+    "id": "uc-053",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Empfehlungen für Beratungsszenarien mit Reasoning-Modellen erzeugen",
+    "beschreibung": "60 Management-Consulting-Szenarien aus sechs Bereichen, vier Modelle erzeugen 240 Empfehlungen. Bewertet werden sie von KI und zwei Menschen. Reasoning-Modelle sind bei hoher Komplexität etwas besser. Kein ERP-Bezug, keine Praxisprüfung.",
+    "tool": "Haiku 4.5, GPT-4o-mini u. a. (laut Quelle)",
+    "mehrwert": "Qualität: +0,62 von 16 Punkten für Reasoning-Modelle (15,94 vs. 15,32; Tab. 4, S. 1109). Kein Zeitwert.",
+    "quelle": "Brandas, C., Albu, A., Mariutac, G., Reychav, I., Mchaney, R., Sharma, M., & Debons, N. (2026). Thinking Slow, Deciding Better? LRM versus LLM Performance on Organisational Decision Tasks. Procedia Computer Science (13th International Conference on Information Technology and Quantitative Management). Elsevier. https://doi.org/10.1016/j.procs.2026.08.153"
+  },
+  {
+    "id": "uc-054",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Ideen und Konzeptrichtungen im Innovationsprojekt mit TRIZ und ChatGPT",
+    "beschreibung": "In einem echten Projekt (Pipetten-Racks) erzeugt ChatGPT-4o mit einem TRIZ-Prompt 50 Ideen und 5 Konzeptrichtungen. Verglichen wird mit den Lösungen des Beratungsteams. Die Methode wird laut Autoren nicht ersetzt.",
+    "tool": "ChatGPT-4o (laut Quelle)",
+    "mehrwert": "Qualität: 3 von 5 Konzeptrichtungen stimmen mit dem Beratungsteam überein (S. 185). Kein Zeitwert.",
+    "quelle": "Phadnis, N., & Torkkeli, M. (2025). Evaluating the Effectiveness of Generative AI in TRIZ: A Comparative Case Study. In IFIP Advances in Information and Communication Technology (Vol. 735). Springer. https://doi.org/10.1007/978-3-031-75919-2_11"
+  },
+  {
+    "id": "uc-055",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "ChatGPT in der Datenberatung einer Bibliothek",
+    "beschreibung": "Eine Datenberatung einer Universitätsbibliothek nutzt ChatGPT in drei echten Anfragen: Ashby-Diagramm, Zahlenwerte aus einem Video auslesen und Vorschlag für eine Datenanalyse. Ein Zeitvergleich mit und ohne KI war nicht möglich. Bei Statistik nur als Vorschlag nutzen.",
+    "tool": "ChatGPT (laut Quelle)",
+    "mehrwert": "Kein Messwert. Einzelbeispiele, Zeitvergleich laut Autoren nicht möglich (S. 420).",
+    "quelle": "Tezbasaran, A., & Ricci, S. (2025). Embracing the AI Revolution: ChatGPT’s Role in Advancing Data Science Consultation Services. Journal of Data Science, 23(2), 416–428. https://doi.org/10.6339/25-JDS1184"
+  },
+  {
+    "id": "uc-056",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Bedarfsanalyse aus Interviews und Fragebögen mit LLM-Agenten",
+    "beschreibung": "Zwei LLM-Agenten mit RAG werten 10 Interviews mit Führungskräften eines Beratungsunternehmens und 20 Fragebögen von Beratern aus. Die Ergebnisse liegen nahe an der Analyse von Experten. Eine Zeitersparnis wird nur behauptet.",
+    "tool": "LLM-Agenten mit RAG (kein einzelnes Produkt)",
+    "mehrwert": "Kein Messwert. Ergebnisse laut Autoren nahe an der Expertenanalyse, Zeitersparnis nur behauptet (S. 1681–1683).",
+    "quelle": "Su, Y., Mirafzal, R., & Cardinal J.S.-L. (2025). Exploring LLM-based agents for need analysis of knowledge management practice. Proceedings of the Design Society, 5 (ICED25). Cambridge University Press. https://doi.org/10.1017/pds.2025.10181"
+  },
+  {
+    "id": "uc-057",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "KI-Berater-Team für PESTEL- und SWOT-Analysen",
+    "beschreibung": "Mehrere KI-Agenten recherchieren im Netz und erstellen und überarbeiten strategische Analysen (PESTEL für Apple, SWOT für Bose). 34 Personen bewerten die Ergebnisse. Nur zwei Fälle.",
+    "tool": "Claude 3.5 Sonnet als Basis (laut Quelle)",
+    "mehrwert": "Qualität: ROUGE-1 PESTEL +17,15 %, SWOT +7,72 % gegenüber Basis-LLM (S. 15, 17); 67 % der Bewerter bevorzugen CIAIC (Tab. 14, S. 21). Kein Zeitwert.",
+    "quelle": "Kim, S., Ha, J., Lee, H., Park, S., & Cho, S. (2026). Human-guided collective LLM intelligence for strategic planning via two-stage information retrieval. Information Processing & Management. https://doi.org/10.1016/j.ipm.2025.104288"
+  },
+  {
+    "id": "uc-058",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Frage-Antwort-System für Beratungsdokumente (RAG)",
+    "beschreibung": "Bei der Beratungsfirma Visagio beantwortet ein RAG-System Fragen zu Projektdokumenten, die per Whisper und OCR aufbereitet wurden. Bewertet wird automatisch mit RAGAS auf einem synthetischen Testset, ohne Nutzer.",
+    "tool": "GPT-4o-mini, Whisper (laut Quelle)",
+    "mehrwert": "Qualität: Answer Relevancy 80,36 % → 96,36 % (Tab. II, S. 59). Kein Zeitwert.",
+    "quelle": "Miyaji, R., Moulin, R., Moncao, S., & MacHado, L. (2025). Empowering Business Decisions and Knowledge Management Through Advanced RAG-Driven QA Systems. In 2025 IEEE Conference on Artificial Intelligence (CAI). IEEE. https://doi.org/10.1109/CAI64502.2025.00016"
+  },
+  {
+    "id": "uc-059",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Backlog-Vorbereitung für Sprints mit KI beschleunigen",
+    "beschreibung": "In einem Pilot bei der BIDV Bank (3 Jira-Workspaces) bereitet KI das Backlog für Sprints vor. Kurze Pilotzeit, Urteil von Experten, gut strukturierte Dokumente.",
+    "tool": "Nicht angegeben",
+    "mehrwert": "Zeit: Backlog-Vorbereitung 8 h → 2 h je Sprint, −75 % (Tab. 1 und 3, S. 565–566). Qualität: Genauigkeit 75–85 % (Mensch 95–100 %), Format-Konformität 65 % → 100 % (Tab. 2, S. 566).",
+    "quelle": "Linh, T. H., Diep, V. T., & Hung, P. D. (2027). AI-Based System for Automatic Backlog Generation and Preliminary Estimation from Requirement Documents. In Lecture Notes in Computer Science (39th International Conference IEA/AIE). Springer. https://doi.org/10.1007/978-981-92-2888-1_45"
+  },
+  {
+    "id": "uc-060",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Anforderungen und Use-Case-Diagramm für Systemingenieure mit LLM",
+    "beschreibung": "6 Modellierer erstellen Anforderungen und ein Use-Case-Diagramm unter drei Bedingungen: ohne KI, mit KI-Beschleunigung und mit offenem Zugang. Experten bewerten das Ergebnis. Sehr kleine Stichprobe.",
+    "tool": "ChatGPT-3.5 (laut Quelle)",
+    "mehrwert": "Zeit: ChatGPT-3.5 deckt ca. 39 % des Materials in unter 5 % der Zeit ab (S. 114); Associates ohne Zeitgewinn (Tab. II). Qualität: Korrektheit SME 98,08 % vs. 78,46 % Kontrolle (Tab. II–IV, S. 114).",
+    "quelle": "Crabb, E. S., & Jones, M. T. (2024). Accelerating Model-Based Systems Engineering by Harnessing Generative AI. In 2024 19th Annual System of Systems Engineering Conference (SoSE). IEEE. https://doi.org/10.1109/SOSE62659.2024.10620975"
+  },
+  {
+    "id": "uc-061",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Anforderungen mit mehreren LLM erheben",
+    "beschreibung": "Eine Pipeline aus mehreren LLM erzeugt Anforderungen. Menschen bewerten die Anforderungen meist als klar, nützlich und vollständig. Ein Prototyp wurde daraus sinnvoll bewertet. Keine Zeitmessung.",
+    "tool": "Mehrere LLM, u. a. Mistral und Llama (laut Quelle)",
+    "mehrwert": "Höherer Recall, aber niedrigere Precision und F1 als das beste Einzelmodell (S. 38). Keine Zeitmessung.",
+    "quelle": "Curto, H., Semini, L., & Marques-Neto, H. T. (2027). Evaluating multi-LLM pipelines for early-stage software requirements elicitation: Empirical evidence from multi-LLM orchestration and human-centered evaluation. Empirical Software Engineering, 32, 63. https://doi.org/10.1007/s10664-026-10981-6"
+  },
+  {
+    "id": "uc-062",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Prozessdiagramme für ein Kleinunternehmen mit GPT-4o erstellen",
+    "beschreibung": "GPT-4o erzeugt aus Unternehmensregeln BPMN-Prozessdiagramme für ein Reisebüro (Beispiel Tour buchen und Vertrag unterschreiben). Laut Autoren ersetzt das externe Beratung. Mehrere Durchläufe nötig, Prüfung durch Experten empfohlen.",
+    "tool": "GPT-4o (laut Quelle)",
+    "mehrwert": "Zeit: ca. −80 % Zeit für ein Flussdiagramm (im Fazit, ohne Messmethode, S. 542).",
+    "quelle": "Berezovsky, V., Sluzova, N., Vahrushev, A., Gubkin, D., & Potyomin, V. (2025). Intelligent Support and Modeling of Organizational Structure Redesign for Micro and Small Businesses based on Large Language Models and Fuzzy Rules. In Lecture Notes in Networks and Systems (Vol. 1529). Springer. https://doi.org/10.1007/978-3-031-97992-7_60"
+  },
+  {
+    "id": "uc-063",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Strategieentscheidungen mit debattierenden KI-Agenten",
+    "beschreibung": "Der Prototyp Servi.AI lässt mehrere KI-Agenten Strategieentscheidungen für kleine und mittlere Unternehmen debattieren, mit Quellenbelegen. Test an 12 Strategiefällen, bewertet von LLM-Richtern. Ein einzelnes starkes Modell erreicht die besten Gesamtwerte.",
+    "tool": "Servi.AI (Prototyp, laut Quelle)",
+    "mehrwert": "Qualität: Bestes Einzelmodell 8,22–8,56 von 10 (LLM-Richter, Tab. 2 und 3, S. 16). Kein Zeitwert.",
+    "quelle": "Zhou, X., & Jiang, Z. (2026). Personality-Aware Multi-Agent Decision Support for Enterprise Strategy: Concept, Prototype, and Evaluation of Deliberation Value. Applied System Innovation, 9, 179. https://doi.org/10.3390/asi9090179"
+  },
+  {
+    "id": "uc-064",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Domänenmodelle aus Anforderungstexten erzeugen",
+    "beschreibung": "ChatGPT und das regelbasierte Werkzeug txt2Model erzeugen aus 120 Anforderungstexten Klassen, Attribute, Methoden und Beziehungen. txt2Model ist im Schnitt besser, bei Beziehungstypen sind beide schwächer. Keine Zeitmessung.",
+    "tool": "ChatGPT und txt2Model (laut Quelle)",
+    "mehrwert": "Qualität: Hohe F-Werte bei Klassen, Attributen, Methoden, Beziehungen (S. 1493). Kein Zeitwert.",
+    "quelle": "Bozyigit, F., Bardakci, T., Khalilipour, A., Challenger, M., Ramackers, G., Babur, Ö., & Chaudron, M. R. V. (2024). Generating domain models from natural language text using NLP: a benchmark dataset and experimental comparison of tools. Software and Systems Modeling. https://doi.org/10.1007/s10270-024-01176-y"
+  },
+  {
+    "id": "uc-065",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "User Stories mit LLM erzeugen und Lücken der Analysten schließen",
+    "beschreibung": "LLM erzeugen für drei Projekte User Stories, die mit den Produktions-User-Stories der Analysten verglichen werden. Die LLM finden mehr Lücken, sind aber ungenauer. Validierung durch Analysten bleibt nötig. Kein Zeiteffekt.",
+    "tool": "Mehrere LLM (kein einzelnes Produkt)",
+    "mehrwert": "Qualität: Recall LLM 79,5–98,4 % vs. Analysten 37,7–72,7 % (Tab. 3–5, S. 82:13–82:14). Kein Zeitwert.",
+    "quelle": "Kabadi, V., Wuntakal, A., Gutha, N., Bellarykar, L., Le, X. B. D., Thongtanunam, P., & Treude, C. (2026). Can LLMs Identify Missing Elements in Requirements Elicitation? An Empirical Evaluation Using Production-Derived User Stories in an Industry Setting. In 20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026). LIPIcs. Schloss Dagstuhl. https://doi.org/10.4230/LIPIcs.ESEM.2026.82"
+  },
+  {
+    "id": "uc-066",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Angebote für Ingenieurberatungen mit GenAI vorbereiten",
+    "beschreibung": "In zwei Ingenieur-Beratungsfirmen liest ein GenAI-Prototyp 10 Ausschreibungen aus und entwirft Methodik-Abschnitte. 5 Experten bewerten blind. Nur 3 von 6 Teilaufgaben sind umgesetzt, Tests sind vorläufig.",
+    "tool": "GPT-4o (laut Quelle)",
+    "mehrwert": "Zeit: Entwurf unter 30 Min. statt 1–2 Tage (vorläufige Tests, S. 3197). Qualität: Extraktion F1 96,25 % (Tab. 6, S. 3195); Methodik KI 81,4 % vs. manuell 88,6 % (Tab. 7–8, S. 3195, 3197).",
+    "quelle": "Kwasafo, O. K., Saghatforoush, E., & Govender, N. (2026). A generative AI model for automating construction bid preparation. International Journal of Construction Management, 26(14), 3182–3202. https://doi.org/10.1080/15623599.2026.2629023"
+  },
+  {
+    "id": "uc-067",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Anwendungsfälle von LLM in den sechs BPM-Phasen",
+    "beschreibung": "Eine Literaturübersicht (33 Publikationen, 15 mit LLM-Bezug) ordnet Anwendungsfälle den sechs BPM-Phasen zu. Zielgruppe sind Prozessmanager und -berater. Viele Anwendungsfälle sind noch theoretisch.",
+    "tool": "Kein Tool (Literaturübersicht)",
+    "mehrwert": "Kein Messwert. Literaturübersicht, Anwendungsfälle teils noch theoretisch (S. 260–261).",
+    "quelle": "Bennoit, C., Greff, T., Baum, D., & Bajwa, I. A. (2024). Identifying Use Cases for Large Language Models in the Business Process Management Lifecycle. In 2024 26th International Conference on Business Informatics (CBI). IEEE. https://doi.org/10.1109/CBI62504.2024.00037"
+  },
+  {
+    "id": "uc-068",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Prozessschwächen aus Kundentweets ableiten",
+    "beschreibung": "Ein GPT-4-Verfahren mit Wissensabruf findet in 150 Tweets einer Fluglinie Prozessschwächen und schlägt Verbesserungen vor. Bewertet von Mechanical-Turk-Bewertern. Nur eine Branche, Außenperspektive.",
+    "tool": "GPT-4 mit Wissensabruf (laut Quelle)",
+    "mehrwert": "Qualität: Bewertung KI 4,12 vs. Mensch 3,81 von 5 (S. 5648–5649). Kein Zeitwert.",
+    "quelle": "Rochlitzer, A., & Leopold, H. (2025). Tell Me What to Do: Automatically Generating Process Improvement Suggestions. In Proceedings of the 58th Hawaii International Conference on System Sciences (HICSS). https://doi.org/10.24251/hicss.2025.676"
+  },
+  {
+    "id": "uc-069",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Testfälle und Testszenarien für ERP-Software per Chatbot",
+    "beschreibung": "Ein Chatbot über die OpenAI-API erzeugt Testfälle und Testszenarien für ERP-Software. Beschrieben ist nur, dass Anfragen und Antworten technisch funktionieren. Kein Vergleich mit manuellem Testen. Nur als Anwendungsfall nutzbar.",
+    "tool": "OpenAI-API-Chatbot (laut Quelle)",
+    "mehrwert": "Kein Messwert. Beschrieben ist nur, dass Anfragen und Antworten technisch funktionieren (S. 192).",
+    "quelle": "Garg, A., & Sharma, D. (2023). Generative AI for Software Test Modelling with a focus on ERP Software. In 2023 International Conference on Advances in Computation, Communication and Information Technology (ICAICCIT). IEEE. https://doi.org/10.1109/ICAICCIT60255.2023.10466102"
+  },
+  {
+    "id": "uc-070",
+    "taetigkeit": "konfiguration",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "SAP-Entwickler programmieren mit SAP Joule",
+    "beschreibung": "33 ABAP-Entwickler lösen Aufgaben je 180 Minuten mit und ohne SAP Joule (A/B-Überkreuz-Design) in einem Automobilunternehmen. Es sind Entwickler, keine Berater. Zahlen vertraulich.",
+    "tool": "SAP Joule (laut Quelle)",
+    "mehrwert": "Zeit: Kürzere Durchlaufzeit mit Joule, Zahl nicht genannt (S. 473). Qualität: Codequalität gleich geblieben (S. 474).",
+    "quelle": "Schoeman, M., Scholtz, C., Smuts, H., Louw, P., & Smit, D. (2027). Investigating Developer Productivity Enhancement Through SAP Joule for Developers: A Case Study Evaluation. In Perspectives in Business Informatics Research (BIR 2026). Lecture Notes in Business Information Processing 601. Springer. https://doi.org/10.1007/978-3-032-38498-0_29"
+  },
+  {
+    "id": "uc-071",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Flaky Tests bei LLM-erzeugten Tests untersuchen",
+    "beschreibung": "GPT-4o und Mistral-Large erzeugen Tests für vier Datenbanksysteme (SAP HANA, DuckDB, MySQL, SQLite). Die erzeugten Tests sind etwas häufiger flaky als bestehende. Softwareentwicklung, keine Berater.",
+    "tool": "GPT-4o, Mistral-Large (laut Quelle)",
+    "mehrwert": "Qualität: 72 von 115 flaky Tests (63 %) durch unsortierte Mengen (S. 819). Kein Zeitwert.",
+    "quelle": "Berndt, A., Bach, T., Gemulla, R., Kessel, M., & Baltes, S. (2026). On the Flakiness of LLM-Generated Tests for Industrial and Open-Source Database Management Systems. In 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE-SEIS). ACM. https://doi.org/10.1145/3786583.3786919"
+  },
+  {
+    "id": "uc-072",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Prozessmodell im Chat mit GPT-4 erstellen",
+    "beschreibung": "10 Teilnehmer (5 Fachexperten, 5 Prozessmodellierer) erstellen mit GPT-4 per Chat ein Prozessmodell und ändern es bis zu 3-mal. Kleine Stichprobe, Selbsteinschätzung, nicht reproduzierbar.",
+    "tool": "GPT-4 (laut Quelle)",
+    "mehrwert": "Qualität: 90 % halten ihr Modell für korrekt, 70 % für vollständig (Selbstauskunft, S. 53). Kein Zeitwert.",
+    "quelle": "Klievtsova, N., Kampik, T., Mangler, J., & Rinderle-Ma, S. (2025). Conversationally Actionable Process Model Creation. In Lecture Notes in Computer Science (Vol. 15506). Springer. https://doi.org/10.1007/978-3-031-81375-7_3"
+  },
+  {
+    "id": "uc-073",
+    "taetigkeit": "testing",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Unit-Tests für SAP HANA mit LLM erzeugen",
+    "beschreibung": "Fallstudie bei SAP: Vier LLM erzeugen Unit-Tests für eine Komponente der SAP-HANA-Datenbank und für LevelDB. Beim Erweitern bestehender Tests schlägt GPT-5 die Entwickler-Basis. Nur eine Komponente.",
+    "tool": "Claude, Gemini, GPT-5, Qwen (laut Quelle)",
+    "mehrwert": "Qualität: GPT-5 71,0 % Zeilenabdeckung und 35,6 % Mutation Score vs. Entwickler 66,7 % und 30,4 % (S. 95:9). Kein Zeitwert.",
+    "quelle": "Bekmyradov, V., Bach, T., Berndt, A., Puetz, N. C., Bogacz, B., & Bartz-Beielstein, T. (2026). Evaluating LLM-Based Test Generation for a Large Industrial C++ Database System. A Case Study on SAP HANA. In 20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026). LIPIcs. Schloss Dagstuhl. https://doi.org/10.4230/LIPIcs.ESEM.2026.95"
+  },
+  {
+    "id": "uc-074",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "BPM-Sprachmodell erklärt Prozesse und schlägt Verbesserungen vor",
+    "beschreibung": "ProcessLLM, ein auf BPM feinabgestimmtes LLaMA-2-13b, erklärt BPMN-Prozesse, findet Schwächen und schlägt Verbesserungen vor. Test an einem Beispiel und an zwei echten Prozessen mit vier Fachleuten. Zuverlässigkeit offen.",
+    "tool": "ProcessLLM (feinabgestimmtes LLaMA-2-13b, laut Quelle)",
+    "mehrwert": "Qualität: Perplexity 7,1250 vs. 7,7176 beim Basismodell (Modellmaß, Tab. 1, S. 230). Kein Zeitwert.",
+    "quelle": "Buss, A., Kratsch, W., Schmid, S. J., & Wang, H. (2025). ProcessLLM: A Large Language Model Specialized in the Interpretation, Analysis, and Optimization of Business Processes. In BPM 2024 Workshops. Lecture Notes in Business Information Processing 534, 221–232. Springer. https://doi.org/10.1007/978-3-031-78666-2_17"
+  },
+  {
+    "id": "uc-075",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Interviews mit 15 Beratern: wo sie GenAI einsetzen",
+    "beschreibung": "Interviewstudie mit 15 deutschsprachigen Beratern aus 14 Beratungen. Genannt werden erste Recherche zu neuen Themen (6), E-Mails und Kernaussagen formulieren (6), Übersetzen (2) sowie Präsentationen, Vertragsentwurf und Projektplanung. Effekte nur als Einschätzung.",
+    "tool": "Nicht angegeben (Interviewstudie)",
+    "mehrwert": "Kein Messwert. Effekte nur als Einschätzung der Experten, z. B. „one hour per week is saved“ (S. 137).",
+    "quelle": "Tronnier, F., Löbner, S., Bernet, R., & Rannenberg, K. (2025). Consulting in the Age of AI: A Qualitative Study on the Impact of Generative AI on Management Consultancy Services. In Proceedings of the 58th Hawaii International Conference on System Sciences (HICSS), 132–141. https://doi.org/10.24251/HICSS.2025.017"
+  },
+  {
+    "id": "uc-076",
+    "taetigkeit": "konfiguration",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Daten aus ERP-Altberichten mit multimodalen LLM auslesen",
+    "beschreibung": "Bei einem thailändischen Pharmahersteller lesen vier offene multimodale LLM 400 Lagerbuch-Dokumente aus einem alten ERP-System (2.951 Datensätze). Verglichen wird mit Doppeleingabe durch zwei geschulte Mitarbeiter. Das Freitextfeld ist nur zu 20,8–42,8 % richtig.",
+    "tool": "Qwen3-VL-32B und drei weitere offene Modelle (laut Quelle)",
+    "mehrwert": "Zeit: 13,5–29,4-mal schneller und 97,5–99,5 % billiger; mit Prüfung jedes Datensatzes 1,0-mal schneller (Tab. 17, S. 22). Qualität: Bestes Modell 93,95 % Zellgenauigkeit vs. Mitarbeiter 99,97 % (S. 10, 14).",
+    "quelle": "Lertyosbordin, C., & Trangadisaikul, B. (2026). Open-Weight Multimodal LLMs Versus Manual Data Entry for Legacy ERP Digitization: A Comparative Evaluation of Accuracy, Cost, and Verifiability. Technologies, 14, 522. https://doi.org/10.3390/technologies14090522"
+  },
+  {
+    "id": "uc-077",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Meta-Prompt erzeugt BPM-Referenzmodelle in ChatGPT",
+    "beschreibung": "Ein Senior Process Consultant entwickelt einen Meta-Prompt für ChatGPT-4, der Referenzmodelle für Geschäftsprozesse liefert (Beispiel Dienstreise beantragen). Nur ein Prozess, eine Person bewertet.",
+    "tool": "ChatGPT-4 (laut Quelle)",
+    "mehrwert": "Kein Messwert für Zeit oder Kosten. Selbstbewertung des Autors: einfacher Prompt 1/6/3, Meta-Prompt 10/9/9 von 10 (Tab. 8, S. 326).",
+    "quelle": "Piller, C. (2025). Meta-prompt Engineering in ChatGPT-4 for AI-Generated BPM Reference Models. In Communications in Computer and Information Science (Vol. 2206). Springer. https://doi.org/10.1007/978-3-031-72041-3_22"
+  },
+  {
+    "id": "uc-078",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Reifegrad von IT-Governance-Prozessen mit Gemini bewerten",
+    "beschreibung": "Gemini 2.5 Pro bewertet sechs anonymisierte Prozessdokumente (Störungs- und Änderungsmanagement) nach dem Reifegradmodell EGIT MM und schlägt Verbesserungen vor. Bewertet haben die Entwickler des Modells selbst.",
+    "tool": "Gemini 2.5 Pro (laut Quelle)",
+    "mehrwert": "Kein Genauigkeitswert. Geschätzte API-Kosten 0,26 $ für alle sechs Dokumente (Tab. 2, S. 401); Entwickler des Reifegradmodells sehen die Ergebnisse als „professional, accurate“ (S. 401).",
+    "quelle": "Alshamy, M., Ghannem, A., Ammar, H., Abdelmoez, W., & Abdelfattah, A. M. (2025). Enterprise Governance of Information Technology (EGIT) Maturity Assessment Using Large Language Models. In 2025 35th International Conference on Computer Theory and Applications (ICCTA). IEEE. https://doi.org/10.1109/ICCTA68914.2025.11519862"
+  },
+  {
+    "id": "uc-079",
+    "taetigkeit": "konfiguration",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Bestellungen und Zeiterfassungen per OCR und GPT-4 ins ERP übernehmen",
+    "beschreibung": "OCR liest Bestellungen und Zeiterfassungen ein, GPT-4 mit wenigen Beispielen (Few-Shot) bringt den Text ins JSON-Format für das ERP ERPNext. Der Ansatz ohne LLM passt nur zu einer Vorlage. Zielgruppe sind Unternehmen, keine Berater.",
+    "tool": "OCR und GPT-4 (laut Quelle)",
+    "mehrwert": "Kein Messwert. Keine Zahlen zu Genauigkeit, Zeit oder Kosten im Text (S. 1653).",
+    "quelle": "Lee, T., Kim, G., Ahn, H., Jeong, J., Jeong, M., & Song, J. (2024). Integrating OCR and LLMs for Enhanced Document Digitization in ERP Systems. In 2024 15th International Conference on Information and Communication Technology Convergence (ICTC). IEEE. https://doi.org/10.1109/ICTC62082.2024.10827723"
+  },
+  {
+    "id": "uc-080",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Fragen zum Unternehmensarchitektur-Modell in normaler Sprache stellen",
+    "beschreibung": "Ein lokales LLM macht aus Fragen SQL-Abfragen auf ein ArchiMate-Modell (in MySQL) und antwortet in normaler Sprache. Test mit zwei Modellen, je 10 Fragen, selbst bewertet. Zielgruppe sind Nicht-Experten, keine Berater.",
+    "tool": "Lokales LLM mit LangChain (laut Quelle)",
+    "mehrwert": "Erster Versuch 7 und 5 von 10 Fragen richtig, nach Fehlerbehebung 9 und 8 von 10 (Tab. I, S. 8). Keine Zeitangaben.",
+    "quelle": "Hillmann, P., Heiland, E., Torres, D. V., & Karcher, A. (2025). Large Language Model for the Analysis of Enterprise Architecture Model. In 2025 5th International Conference on Advanced Enterprise Information System (AEIS). IEEE. https://doi.org/10.1109/AEIS68693.2025.00009"
+  },
+  {
+    "id": "uc-081",
+    "taetigkeit": "email",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Low-Code-Agenten für Lieferanten-E-Mails und Wartungsabfragen",
+    "beschreibung": "In der Instandhaltung eines Industrieunternehmens beantwortet der MailBot Lieferanten-E-Mails, der ManuBot fragt die Wartungshistorie ab. Kein direkter SAP-Anschluss. Zeiten aus einem ausgewählten Vorher-Nachher-Vergleich.",
+    "tool": "MailBot und ManuBot (Low-Code-Agenten, laut Quelle)",
+    "mehrwert": "Zeit: E-Mail an Lieferanten von ca. 12–15 Min. auf 2–3 Min.; Wartungsabfrage ca. −50 % (S. 1524).",
+    "quelle": "Peças, P., Pires, D., & Jorge, D. (2026). Improving Efficiency and Effectiveness in Industrial Support Business Processes through Low-Code Conversational AI: Evidence from a Workflow-Embedded Case Study. International Journal of Mathematical, Engineering and Management Sciences, 11(4), 1512–1534. https://doi.org/10.33889/IJMEMS.2026.11.4.062"
+  },
+  {
+    "id": "uc-082",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Anforderungen klassifizieren und ERP-Parameter zuweisen",
+    "beschreibung": "Sechs LLM prüfen an einem echten Anforderungsdokument (30 Anforderungen, 5 doppelt) mit der Comarch-ERP-Optima-Doku die Einstufung als Standard oder Spezifisch und weisen Parameter zu. Nur 3 Modelle gelten als praxistauglich. Ein einziges kleines Dokument.",
+    "tool": "ChatGPT 4o, Gemini 2.0 Flash, DeepSeek R1, Copilot, Qwen 2.5-Max, Claude 3 Haiku (laut Quelle)",
+    "mehrwert": "Einstufung 70–100 % richtig, Parameter zuweisen 85–100 %, Zeit unter 1 bis 15 Min. (Tab. 1 und 2, S. 559–560). Berater braucht laut Autor ca. 0,5–1 Personentag (nicht gemessen, S. 560).",
+    "quelle": "Plecka, P. (2025). Will AI Streamline ERP System Implementations in Enterprises?. Procedia Computer Science (29th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems). Elsevier. https://doi.org/10.1016/j.procs.2025.09.174"
+  },
+  {
+    "id": "uc-083",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Capability Maps für Kunden mit GenAI erstellen",
+    "beschreibung": "Der Prototyp BCMGen erzeugt Business Capability Maps für Beratungskunden. Zwei Berater einer Beratungsfirma testen ihn mehrere Monate. Die Capability-Namen sind genau, die Beschreibungen passen meist, ein Senior-Berater muss weiter überarbeiten. Nur 2 Berater und 3 Iterationen, Halluzinationen bei fehlenden Infos. Grenzfall: Tätigkeit nicht eindeutig (Capability Map, Enterprise Architecture), Workshop-Beitrag.",
+    "tool": "BCMGen (Prototyp, laut Quelle)",
+    "mehrwert": "Zeit: „a couple of hours rather than days“ (Aussage, keine Messung, S. 8). Qualität: Capability-Namen genau, Beschreibungen passen meist (qualitativ, S. 8).",
+    "quelle": "Jung, J., & Wienke, P. (2024). Generating Business Capability Maps using GenAI: A Case Study. In CEUR Workshop Proceedings (Vol. 3855). https://ceur-ws.org/Vol-3855/facete1.pdf"
+  },
+  {
+    "id": "uc-084",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Lieferanten mit ChatGPT bewerten",
+    "beschreibung": "GPT-3.5-Turbo bewertet in einem Fertigungsunternehmen 121 Lieferanten anhand von Textnotizen aus dem Einkauf. Die Bewertung wird mit der Expertenbewertung (AHP-Fuzzy-Methode, 11 Expertenantworten) verglichen. Einkauf und Lieferkette, kein direkter Beratungsbezug. Ein Unternehmen, kleines Expertenurteil.",
+    "tool": "GPT-3.5-Turbo (laut Quelle)",
+    "mehrwert": "Kein Zeitwert (im Abstract nur behauptet). Qualität: Übereinstimmung mit Experten, Genauigkeit 86,12–88,76 %, F1 67,16–74,05 % (Tab. 2, S. 10284).",
+    "quelle": "Wang, X., & Wu, X. (2024). Can ChatGPT serve as a multi-criteria decision maker? A novel approach to supplier evaluation. In 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP). IEEE. https://doi.org/10.1109/ICASSP48485.2024.10447204"
+  },
+  {
+    "id": "uc-085",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Tabellendaten per Frage in normaler Sprache analysieren",
+    "beschreibung": "Ein feinabgestimmtes Mistral-7B erzeugt aus Fragen in normaler Sprache Pandas-Code zur Analyse von Geschäftsdaten. Test mit fünf Kaggle-Datensätzen mit je zehn Fragen, ein Datenexperte prüft die Ergebnisse. Zielgruppe sind Mitarbeitende in der Finanzanalyse, keine Berater. Für schwierige Finanzaufgaben ungeeignet.",
+    "tool": "Mistral-7B, feinabgestimmt (laut Quelle)",
+    "mehrwert": "Kein Zeitwert. Qualität: Genauigkeit 0,6 (nur Feinabstimmung) und 0,72 mit DPO (Tab. I, S. 4).",
+    "quelle": "Nirusanan, T., Prasanth, S., Banujan, K., & Kumara, S. (2024). Refining large language models for tabular data analysis in business domain by laymen text. In 2024 International Research Conference on Smart Computing and Systems Engineering (SCSE). IEEE. https://doi.org/10.1109/SCSE61872.2024.10550809"
+  },
+  {
+    "id": "uc-100",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Interne LLM-Plattform für Recherche und Zusammenfassung in einer Politikberatungs-Organisation",
+    "beschreibung": "Die EU-Forschungsstelle JRC stellt mit GPT@JRC eine eigene, datenschutzkonforme LLM-Plattform für über 10.000 Wissensarbeiter bereit: Chat, Dokumente hochladen und zusammenfassen, API-Anwendungen. Anwendungsfälle sind in einer Pyramide nach Komplexität geordnet (S. 11).",
+    "tool": "GPT@JRC (interne Plattform, laut Quelle)",
+    "mehrwert": "Kein Messwert für Zeit oder Qualität. 12.314 registrierte Nutzer (Stand Nov. 2024, S. 9).",
+    "quelle": "De Longueville, B., Sanchez, I., Kazakova, S., Luoni, S., Zaro, F., Daskalaki, K. & Inchingolo, M. (2025). The Proof Is in the Eating: Lessons Learnt from One Year of Generative AI Adoption in a Science-for-Policy Organisation. AI (MDPI), 6(6), 128. https://doi.org/10.3390/ai6060128"
+  },
+  {
+    "id": "uc-101",
+    "taetigkeit": "requirements engineering",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Funktionale Prototypen per Dialog mit der KI bauen (Vibe Coding)",
+    "beschreibung": "UX-Fachleute einer Digitalagentur beschreiben in normaler Sprache, was ein Prototyp können soll, und lassen ihn von einem LLM als lauffähigen Code erzeugen. Der Prototyp dient zur Abstimmung von Anforderungen mit dem Kunden und wird an die Entwicklung übergeben (Prozess Intent–Context–Quality, S. 4).",
+    "tool": "LLM-gestützte Coding-Werkzeuge (kein einzelnes Produkt)",
+    "mehrwert": "Kein Messwert. Laut Erfahrungsbericht Prototypen in Stunden statt Tagen (S. 4, S. 7).",
+    "quelle": "Hohn, C. & Loydl, K. (2026). Vibe Coding: intention instead of implementation How UX professionals build, evaluate, and hand over functional prototypes with AI. i-com, 25(2), 315–324. https://doi.org/10.1515/icom-2026-0018"
+  },
+  {
+    "id": "uc-102",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Texte und Recherchen im Wissens- und Technologietransfer mit LLMs vorbereiten",
+    "beschreibung": "12 Experten aus deutschen Forschungseinrichtungen nennen 15 KI-Anwendungsfälle, davon 6 im Einsatz oder Pilot. Einstieg ist sprachbasierte Arbeit: Texte, Informationssuche, Aufbereitung von Inhalten für Transfer und Beratung von Forschern (Matrix S. 8).",
+    "tool": "LLMs in eigener, datenschutzkonformer Umgebung (laut Quelle)",
+    "mehrwert": "Kein Messwert. Anwendungsfälle aus 12 Experteninterviews (S. 8–9).",
+    "quelle": "Lovrekovic, J., Etzkorn, M., Jürjens, J., Tavakoligargari, M., Gieß, A., Korflesch, H. V. & Fettke, P. (2026). AI Use Cases in Knowledge and Technology Transfer: Evidence from Expert Interviews. Proceedings of the Pacific Asia Conference on Information Systems (PACIS 2026)."
+  },
+  {
+    "id": "uc-103",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Marketing-Inhalte mit KI-Tools in einem kleinen Team erstellen",
+    "beschreibung": "Ein Marketing-Team, das nach Personalabbau aus drei Mitarbeitern besteht, setzt KI-Werkzeuge im Tagesgeschäft für Texte und Content ein. Begleitet über 3 Monate mit Interviews und Action Research (S. 1–2).",
+    "tool": "ChatGPT und weitere KI-Tools (laut Quelle)",
+    "mehrwert": "Kein eigener Messwert. Die auf S. 3 genannten 40 % / 25 % stammen aus Dell’Acqua et al. (2023), nicht aus dieser Studie.",
+    "quelle": "Szenftner, A., Stumpp, S. & Knopf, T. (2024). Exploring the Potential of AI to Increase Productivity in Small Marketing Teams. Proceedings of the European Conference on Innovation and Entrepreneurship (ECIE), 19(1). https://doi.org/10.34190/ecie.19.1.2468"
+  },
+  {
+    "id": "uc-104",
+    "taetigkeit": "email",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "Copilot für Übersetzen, Zusammenfassen und Texte im Finanzunternehmen",
+    "beschreibung": "64 Mitarbeiter eines nordischen Finanzunternehmens nennen 186 Aufgaben, für die sie Copilot einsetzen wollen. Den größten Nutzen erwarten sie beim Übersetzen, Zusammenfassen und Erstellen von Inhalten (PDF-S. 361).",
+    "tool": "Microsoft Copilot (laut Quelle)",
+    "mehrwert": "Nur Erwartungen: 68,8 % erwarten weniger Zeitaufwand, über 50 % höhere Qualität (PDF-S. 359). Keine Messung.",
+    "quelle": "Cellarova, K., Kedziora, J., Goudarzi, M. & Collan, M. (2026). Adopting Generative AI – Preliminary Survey Results About Expectations About the Use and the Effects of Use from the Financial Industry. Lecture Notes in Business Information Processing. Springer. https://doi.org/10.1007/978-3-032-26363-6_27"
+  },
+  {
+    "id": "uc-105",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Prozesswissen aus Unternehmensdokumenten erschließen",
+    "beschreibung": "Ein Prototyp mit RAG zieht Prozesswissen aus Unternehmensdokumenten und beantwortet Fragen dazu im Chat. Fangfragen prüfen, ob das Modell erfindet (PDF-S. 261).",
+    "tool": "LLM-Chatbot mit RAG (Prototyp)",
+    "mehrwert": "28 von 29 Antworten bestanden die Bewertung durch die Autoren (PDF-S. 262). Keine Zeitmessung.",
+    "quelle": "Franzoi, S., Delwaulle, M., Dyong, J., Schaffner, J., Burger, M. & vom Brocke, J. (2025). Using Large Language Models to Generate Process Knowledge from Enterprise Content. Business Process Management Workshops (BPM 2024), LNBIP 534. Springer. https://doi.org/10.1007/978-3-031-78666-2_19"
+  },
+  {
+    "id": "uc-106",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "Informationen aus vielen Geschäftsdokumenten sammeln und vergleichen",
+    "beschreibung": "Der Assistent Marco zieht Angaben aus einer Sammlung von Geschäftsdokumenten (z. B. Verträge, Berichte), fasst sie in einer Tabelle zusammen und schlägt Folgeschritte vor.",
+    "tool": "Marco (Prototyp von Adobe Research)",
+    "mehrwert": "16 % schneller und mit weniger Aufwand als ohne Assistent (Usability-Studie, n=16, S. 1).",
+    "quelle": "Fok, R., Lipka, N., Sun, T. & Siu, A. (2024). Supporting Business Document Workflows via Collection-Centric Information Foraging with Large Language Models. Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI ’24). ACM. https://doi.org/10.1145/3613904.3641969"
+  },
+  {
+    "id": "uc-107",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Studien in einer Literaturanalyse automatisch einordnen",
+    "beschreibung": "Ein LLM liest Studientexte und ordnet sie nach Land, Methode und Teilnehmertyp ein, um Teile eines systematischen Reviews nachzubauen (zero-shot).",
+    "tool": "PaLM 2 / text-bison (laut Quelle)",
+    "mehrwert": "Genauigkeit 90 % (Land), 80 % (Methode, Mehrheitsklasse 70 %), 68,75 % (Teilnehmertyp) (Tab. II, S. 3). Keine Zeitmessung.",
+    "quelle": "Platt, M. & Platt, D. (2023). Effectiveness of Generative Artificial Intelligence for Scientific Content Analysis. 2023 IEEE 17th International Conference on Application of Information and Communication Technologies (AICT). https://doi.org/10.1109/AICT59525.2023.10313167"
+  },
+  {
+    "id": "uc-108",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Klassifikation",
+    "titel": "Dokumente per Prompt klassifizieren (Co-Pilot in Geschäftsprozessen)",
+    "beschreibung": "Ein LLM ordnet Dokumente per Prompt ohne Feinabstimmung Kategorien zu (Beispiel: ICD-10-Codes). Ergebnis unbefriedigend, daher nur als Co-Pilot mit menschlicher Prüfung denkbar (S. 1–2).",
+    "tool": "GPT-3.5 (laut Quelle)",
+    "mehrwert": "Precision 0–16,67 %, Recall 0–66,67 % je Fall (Tab. 1, S. 4). Für Vollautomatisierung ungeeignet.",
+    "quelle": "Ilagan, J. R., Ilagan, J. B., Basallo, C. L. & Alabastro, Z. M. (2024). Exploratory prompting of large language models to act as co-pilots for augmenting business process work in document classification. Procedia Computer Science, 237, 420–425. https://doi.org/10.1016/j.procs.2024.05.123"
+  },
+  {
+    "id": "uc-109",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Wissens-Chatbot für Fragen im Reporting-Projekt",
+    "beschreibung": "Ein Chatbot beantwortet Fragen von Mitarbeitern aus einer kuratierten Wissensbasis eines Reporting-Projekts im Finanzbereich (SAP Analytics Cloud) und übergibt schwierige Fälle an Menschen.",
+    "tool": "Unternehmens-Chatbot mit RAG (Prototyp)",
+    "mehrwert": "Aufgabenzeit im Mittel 13:46 min (9:36–19:41), 280 Interaktionen, 15 Mitarbeiter (PDF-S. 79, 87). Kein Vergleich ohne Chatbot.",
+    "quelle": "Högemann, M., Pál, I. & Thomas, O. (2026). Evidence-Based Design of a Knowledge Chatbot: From Interaction Mechanisms to Design Principles. Lecture Notes in Computer Science. Springer. https://doi.org/10.1007/978-3-032-28316-0_4"
+  },
+  {
+    "id": "uc-110",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "GenAI-Dienste für Wissensmanagement in Unternehmen",
+    "beschreibung": "Aus Bedarfsanalysen mit Unternehmen leiten die Autoren einen Katalog von GenAI-Anwendungsfällen für Wissensmanagement ab, u. a. Suche, Zusammenfassen und Erstellen von Inhalten für Vertrieb und Kundenservice (S. 2–4).",
+    "tool": "Generische LLM-Dienste (kein Produkt genannt)",
+    "mehrwert": "Kein Messwert. Katalog von Anwendungsfällen.",
+    "quelle": "Kudryavtsev, D., Khan, U. A. & Kauttonen, J. (2024). Transforming Knowledge Management Using Generative AI: From Theory to Practice. Proceedings of the 16th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management (IC3K). SciTePress. https://doi.org/10.5220/0013071400003838"
+  },
+  {
+    "id": "uc-111",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "KI als Teamkollege bei der Entwicklung von Produktideen",
+    "beschreibung": "In einem Feldexperiment bei Procter & Gamble arbeiten 791 Fachkräfte allein oder im Team, mit oder ohne GPT-4, an echten Aufgaben der Produktentwicklung.",
+    "tool": "GPT-4 (laut Quelle)",
+    "mehrwert": "Qualität der Lösungen +0,37 SD für Einzelne mit KI und +0,39 SD für Teams mit KI gegenüber Einzelnen ohne KI (randomisiert, n=791, S. 10–11).",
+    "quelle": "Dell’Acqua, F., Ayoubi, C., Lifshitz, H., Sadun, R., Mollick, E., Mollick, L., Han, Y., Goldman, J., Nair, H., Taub, S. & Lakhani, K. R. (2026b). The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork. Organization Science. https://doi.org/10.1287/orsc.2025.20702"
+  },
+  {
+    "id": "uc-112",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "GenAI zum Erklären und Aufbereiten von Informationen in der Wissensarbeit",
+    "beschreibung": "24 Wissensarbeiter, darunter Berater und Projektmanager, nutzen GenAI (meist ChatGPT), um Informationen darzustellen, zu erzeugen, zu bewerten, zu erklären und weiterzugeben (Tagebuchstudie und Interviews, Tab. 1, PDF-S. 9).",
+    "tool": "ChatGPT, Bard, Bing, Claude u. a. (laut Quelle)",
+    "mehrwert": "Kein Messwert. Qualitative Ergebnisse.",
+    "quelle": "Jarrahi, M. H., Li, L., Robinson, A. P. & Meng, S. (2025). Generative AI and the augmentation of information practices in knowledge work. Behaviour & Information Technology. https://doi.org/10.1080/0144929X.2025.2551570"
+  },
+  {
+    "id": "uc-113",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Berateranfragen zu Richtlinien mit Quellenangabe beantworten",
+    "beschreibung": "Ein Suchportal mit Hybrid-RAG beantwortet Fragen von Finanzberatern zu internen Richtlinien, prüft Zugriffsrechte vor der Antwort und gibt Quellen an.",
+    "tool": "Hybrid-RAG-Suchportal (Prototyp)",
+    "mehrwert": "Recall@5 87,9 % statt 68,5 %, Genauigkeit 66,3 % statt 48,1 %, Halluzinationsrate 3,4 % statt 10,8 % (Benchmark, 800 Anfragen, Tab. I–II, S. 5).",
+    "quelle": "Gudipuri, N. (2026). Enterprise Search Portals: Hybrid RAG at Scale for Compliance-Sensitive Knowledge Work. 2026 International Conference on Integrated Intelligence and Cognitive Engineering (ICIICE). IEEE. https://doi.org/10.1109/ICIICE69672.2026.11565414"
+  },
+  {
+    "id": "uc-114",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Ideen und Entwürfe in Werbeagenturen mit Bild-KI entwickeln",
+    "beschreibung": "20 Praktiker aus Werbeagenturen nutzen Text-zu-Bild-KI für Ideenfindung und Entwürfe. Daraus entsteht ein co-kreatives Prozessmodell der Zusammenarbeit von Mensch und KI (S. 6, Modell S. 12–14).",
+    "tool": "Text-zu-Bild-KI (z. B. Midjourney, laut Quelle)",
+    "mehrwert": "Kein Messwert. Qualitative Interviews.",
+    "quelle": "Cui, W., Liu, M. J. & Yuan, R. (2025). Exploring the Integration of Generative AI in Advertising Agencies: A Co-Creative Process Model for Human–AI Collaboration. Journal of Advertising Research. https://doi.org/10.1080/00218499.2024.2445362"
+  },
+  {
+    "id": "uc-115",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "KI übernimmt Routine, Mensch behält die Kontrolle",
+    "beschreibung": "14 bis 15 Interviews, überwiegend mit Softwareingenieuren: KI wird als Ergänzung erlebt, wenn sie wiederholende Aufgaben übernimmt und die Entscheidung beim Menschen bleibt.",
+    "tool": "Claude, Cursor u. a. (laut Quelle)",
+    "mehrwert": "Kein Messwert. Qualitative Interviews.",
+    "quelle": "Hughes, G. & Rogers, Y. (2026). Intrinsic Reward Drives Human-AI Complementarity. HHAI 2026, Frontiers in Artificial Intelligence and Applications. IOS Press. https://doi.org/10.3233/FAIA260542"
+  },
+  {
+    "id": "uc-116",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Textentwürfe mit GenAI erstellen und den Aufwand steuern",
+    "beschreibung": "21 Wissensarbeiter, die GenAI häufig nutzen, berichten: Der Aufwand sinkt meist nicht, sondern verlagert sich auf Steuern, Prüfen und Nacharbeiten. Sie sehen sich als Prozessadministratoren (S. 1).",
+    "tool": "ChatGPT u. ä. (laut Quelle)",
+    "mehrwert": "Kein Messwert. Qualitative Interviews (n=21).",
+    "quelle": "Memmert, L., Soroko, D. & Bittner, E. (2025). From Effort Reduction to Effort Management: An Expectancy Theory Perspective on Professionals’ Work Practices with Generative AI. Business & Information Systems Engineering, 67(5), 615–635. https://doi.org/10.1007/s12599-025-00960-4"
+  },
+  {
+    "id": "uc-117",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "Analysen und Zusammenfassungen mit strukturierten Prompts verbessern",
+    "beschreibung": "In einem Experiment bewerten 105 Teilnehmer LLM-Ausgaben für Analyse- und Zusammenfassungsaufgaben, die mit verschiedenen Prompt-Techniken erzeugt wurden.",
+    "tool": "LLM (ChatGPT, laut Quelle)",
+    "mehrwert": "Wahrgenommene Nützlichkeit +0,84 (Chain-of-Thought) und +0,82 (Few-Shot) Punkte gegenüber Zero-Shot (p<0,001, PDF-S. 21).",
+    "quelle": "Cantini, A. & De Mauro, A. (2026). Better Prompts, Better Usefulness: A Systematic Review and Experimental Evaluation of Structured Prompting Techniques in Large Language Models. Big Data and Cognitive Computing, 10(7), 224. https://doi.org/10.3390/bdcc10070224"
+  },
+  {
+    "id": "uc-118",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "Dokumente mit verschiedenen GenAI-Tools zusammenfassen",
+    "beschreibung": "Vier Tools fassen sechs Dokumente zusammen, bewertet mit ROUGE und BERTScore. Kein Tool ist klar am besten.",
+    "tool": "ChatGPT, Microsoft Copilot, Gemini, Claude",
+    "mehrwert": "ROUGE 0,171 (Claude) bis 0,148 (Gemini) (S. 7). Kleine Stichprobe (6 Dokumente).",
+    "quelle": "Rinco, M., Scarso, E., Taraghi, N. & Kirchner, K. (2025). A Comparative Analysis of Generative AI Systems for Document Summarisation. Proceedings of the European Conference on Knowledge Management (ECKM)."
+  },
+  {
+    "id": "uc-119",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "LLMs im Arbeitsalltag über längere Zeit nutzen",
+    "beschreibung": "In einer zweiwöchigen Tagebuchstudie nutzen 15 Teilnehmer (überwiegend Studenten) LLMs für alltägliche Aufgaben. Effizienz ist der Haupttreiber, für Recherche sind LLMs wegen Halluzinationen weniger geeignet (S. 3).",
+    "tool": "ChatGPT u. a. (laut Quelle)",
+    "mehrwert": "Kein Messwert. Selbstauskunft: höhere wahrgenommene Leistung bei längerer Nutzung.",
+    "quelle": "Kobiella, C., Mitrevska, T., Schmidt, A. & Draxler, F. (2025). When Efficiency Meets Fulfillment: Understanding Long-Term LLM Integration in Knowledge Work. Proceedings of the 4th Annual Symposium on Human-Computer Interaction for Work (CHIWORK ’25). ACM. https://doi.org/10.1145/3729176.3729180"
+  },
+  {
+    "id": "uc-120",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "ChatGPT als Sparringspartner im Entwicklungsteam",
+    "beschreibung": "13 Data Scientists, Manager, Entwickler und Designer nutzen ChatGPT und Copilot, um Fragen zu klären und schneller zu lernen. Die KI ersetzt teilweise das Fragen bei Kollegen (S. 6).",
+    "tool": "ChatGPT, GitHub Copilot (laut Quelle)",
+    "mehrwert": "Kein Messwert. Qualitative Interviews (n=13).",
+    "quelle": "Ulfsnes, R., Moe, N. B., Stray, V. & Skarpen, M. (2024). Transforming Software Development with Generative AI: Empirical Insights on Collaboration and Workflow. In Generative AI for Effective Software Development. Springer. https://doi.org/10.1007/978-3-031-55642-5_10"
+  },
+  {
+    "id": "uc-121",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Gebrauchstexte mit einem LLM-Ablauf aus Suche, Gliederung und Ausarbeitung schreiben",
+    "beschreibung": "Ein LLM sucht passende Textstellen, erstellt eine Gliederung und arbeitet die Abschnitte aus. Verglichen wird mit manuellem Schreiben bei drei Aufgaben.",
+    "tool": "LLM-Workflow (Prototyp)",
+    "mehrwert": "57 → 11 min, 49 → 9 min, 36 → 7 min bei gleicher oder besserer Bewertung (Tab. 8, PDF-S. 6). Nur 3 Autoren, die die Methode selbst entwickelt haben.",
+    "quelle": "Lu, W., Yang, Y., Wei, W. & Yin, C. (2025). Research on the Method of Integrating Large Language Model into Applied Text Generation Workflow. Proceedings of the 2025 9th International Conference on Electronic Information Technology and Computer Engineering (EITCE 2025). ACM. https://doi.org/10.1145/3766671.3766868"
+  },
+  {
+    "id": "uc-122",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Informationsextraktion",
+    "titel": "LLMs übernehmen analytische Routinearbeit in der Anlageberatung",
+    "beschreibung": "Chinesische Vermögensverwalter führen LLMs ein. Analytische Routinearbeit wird automatisiert, Berater haben mehr Zeit für Kunden; die Zahl der Berater steigt (Koeffizient 0,048, Tab. 5, PDF-S. 11).",
+    "tool": "LLM-Einführung laut Stellenanzeigen (kein Produkt genannt)",
+    "mehrwert": "Portfoliorendite +0,91 Prozentpunkte, Kundenbindung +2,5 Prozentpunkte, Gebühren stabil (Difference-in-Differences, 7.795 Firm-Jahre, PDF-S. 2, 12).",
+    "quelle": "Song, L. & Lyu, H. (2026). Do large language models displace or complement investment advisors? Evidence from Chinese wealth management firms. International Review of Economics and Finance, 111, 105636. https://doi.org/10.1016/j.iref.2026.105636"
+  },
+  {
+    "id": "uc-123",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "GenAI in Strategieanalyse und Strategieformulierung",
+    "beschreibung": "Literaturübersicht und Umfrage mit 36 Strategie-Fachleuten: 13 GenAI-Anwendungsfälle in der Strategieentwicklung, bewertet nach Produktivitätswirkung und technischer Komplexität (S. 2–3).",
+    "tool": "GenAI allgemein (kein Produkt genannt)",
+    "mehrwert": "Kein Messwert. Einschätzung der Produktivitätswirkung durch 36 Fachleute (Tab. 2–3).",
+    "quelle": "Wunder, A., Fränzl, J., Au, C., Winkler, T. & Paul, H. (2025). Mapping the Landscape of Generative AI Use Cases in Strategic Management: A Systematic Literature Review and Survey Assessment. PACIS 2025 Proceedings. AIS Electronic Library."
+  },
+  {
+    "id": "uc-124",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Fragen zu internen technischen Berichten an einen LLM-Assistenten delegieren",
+    "beschreibung": "6 Ingenieure beantworten 40 Fragen zu 19 internen Berichten manuell und mit einem Unternehmens-LLM-Assistenten. Nicht beantwortbare Fragen beantwortete der Assistent trotzdem selbstsicher (S. 1).",
+    "tool": "Unternehmens-LLM-Assistent (laut Quelle)",
+    "mehrwert": "Antwortzeit 62,4 s → 9,7 s, Korrektheit aber 66,7 % statt 78,2 % (S. 1).",
+    "quelle": "Gelner, A. D., Stahr, J., Braun, A. & Baur, A. (2026). A Compact Screening Protocol for Human-AI Co-creation in Technical Knowledge Work. CERN IdeaSquare Journal of Experimental Innovation, 10(2), 135–140. https://doi.org/10.23726/cij.2026.1833"
+  },
+  {
+    "id": "uc-125",
+    "taetigkeit": "workshop",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Meeting-Ziele mit KI klären und im Blick behalten",
+    "beschreibung": "Ein LLM leitet aus Meeting-Inhalten Ziele ab und zeigt passiv an oder fragt aktiv nach, ob das Gespräch noch auf Kurs ist. Getestet mit 15 Wissensarbeitern und 12 echten Meeting-Datensätzen.",
+    "tool": "LLM-Prototyp (Microsoft Research)",
+    "mehrwert": "Kein Messwert. Zielklärung als Hauptnutzen genannt (11 von 15, S. 9).",
+    "quelle": "Chen, X., Tankelevitch, L., Vanukuru, R., Scott, A. E., Panda, P. & Rintel, S. (2025). Are We on Track? AI-Assisted Active and Passive Goal Reflection during Meetings. Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI ’25). ACM. https://doi.org/10.1145/3706598.3714052"
+  },
+  {
+    "id": "uc-126",
+    "taetigkeit": "loesungssuche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "KI-Coding-Hilfe statt öffentlichem Wissensaustausch",
+    "beschreibung": "Paneldaten von ca. 38.000 GitHub-Entwicklern (2019–2025): Nach Mitte 2022 hängt die Produktivität weniger mit Beiträgen zum öffentlichen Wissensaustausch zusammen, Hilfe kommt privat von KI-Tools.",
+    "tool": "GenAI-Coding-Tools (laut Quelle)",
+    "mehrwert": "Kopplung Produktivität/Wissensbeteiligung −0,138 SD (ca. 44 % der Vor-KI-Steigung, S. 1). Kein direkter Effekt auf Zeit oder Qualität.",
+    "quelle": "Jiang, T. (2026). Coding Alone? AI-Assisted Software Work and the Decoupling of Productivity from Public Knowledge-Infrastructure Participation. Journal of Intelligence, 14(5), 89. https://doi.org/10.3390/jintelligence14050089"
+  },
+  {
+    "id": "uc-127",
+    "taetigkeit": "email",
+    "kiAufgabe": "Zusammenfassung",
+    "titel": "Gemini in Mail, Dokumenten und Suche im Arbeitsalltag",
+    "beschreibung": "7 Fokusgruppen mit 37 Mitarbeitern: GenAI hilft beim Informationsmanagement, Erstellen von Inhalten, Problemlösen und in Kommunikation und Zusammenarbeit (S. 1).",
+    "tool": "Google Gemini in Workspace",
+    "mehrwert": "Kein Messwert. Selbstauskunft: Produktivitätsgewinne als Zeitumverteilung.",
+    "quelle": "Sun, N. & Kalar, D. (2025). Gemini at Work: Knowledge Workers' Perceptions and Assessment of Productivity Gains. Proceedings of the 2025 ACM Designing Interactive Systems Conference (DIS ’25). ACM. https://doi.org/10.1145/3715336.3735679"
+  },
+  {
+    "id": "uc-128",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "LLMs für Code, Textverbesserung und Automatisierung in der Wissensarbeit",
+    "beschreibung": "Zwei Umfragen (n=216 und n=107) zeigen, wofür Wissensarbeiter LLMs nutzen (vor allem Code und Textverbesserung) und was sie künftig automatisieren wollen.",
+    "tool": "LLMs allgemein (laut Quelle)",
+    "mehrwert": "Kein Messwert. Knapp 70 % wünschen sich Automatisierung (PDF-S. 12).",
+    "quelle": "Brachman, M., El-Ashry, A., Dugan, C. & Geyer, W. (2025). Current and Future Use of Large Language Models for Knowledge Work. Proceedings of the ACM on Human-Computer Interaction. https://doi.org/10.1145/3757403"
+  },
+  {
+    "id": "uc-129",
+    "taetigkeit": "doku",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "Produktmanager delegieren Dokumente, Zusammenfassungen und E-Mails an GenAI",
+    "beschreibung": "Umfrage unter 885 Produktmanagern, Telemetrie von 731 und 15 Interviews bei Microsoft: Wofür GenAI genutzt wird und welche Arbeit delegiert wird.",
+    "tool": "Microsoft Copilot u. a. (laut Quelle)",
+    "mehrwert": "Kein Zeitwert. 74 % entwerfen oder überarbeiten Dokumente mit GenAI, 53 % fassen zusammen, 32 % schreiben E-Mails (n=735, PDF-S. 5).",
+    "quelle": "Ulloa, M., Butler, J. L., Haniyur, S., Miller, C., Amos, B., Sarkar, A. & Storey, M.-A. (2026). Product Manager Practices for Delegating Work to Generative AI: \"accountability must not be delegated to non-human actors\". Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP 2026). https://doi.org/10.1145/3786583.3786849"
+  },
+  {
+    "id": "uc-130",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Analystenfragen im Investment Banking mit LLM und Fachfunktionen beantworten",
+    "beschreibung": "GPT-4 beantwortet Analystenfragen zu Unternehmen und Transaktionen mit Funktionen für Informationsabruf und Planung.",
+    "tool": "GPT-4 mit domänenspezifischen Funktionen (ModuleQ)",
+    "mehrwert": "12 von 16 Aufgaben richtig mit Funktionen, ohne höchstens 2 (Benchmark, S. 1).",
+    "quelle": "Harvel, N., Haiek, F. B., Ankolekar, A. & Brunner, D. J. (2024). Can LLMs Answer Investment Banking Questions? Using Domain-Tuned Functions to Improve LLM Performance on Knowledge-Intensive Analytical Tasks. Proceedings of the AAAI Symposium Series, 3(1). https://doi.org/10.1609/aaaiss.v3i1.31191"
+  },
+  {
+    "id": "uc-131",
+    "taetigkeit": "recherche",
+    "kiAufgabe": "Textgenerierung",
+    "titel": "GenAI in Datensammlung, Reporting und Beratungsbericht einer IT-Beratung",
+    "beschreibung": "In einem IT-Beratungshaus wird GenAI entlang der Beratungstätigkeiten eingesetzt (Datensammlung, Ideenfindung, Entscheidung, Reporting, Beratungsbericht). Workshops mit Umfragen zeigen, welche Tools genutzt werden.",
+    "tool": "ChatGPT (11 von 21 Nennungen, PDF-S. 278)",
+    "mehrwert": "Kein Messwert. ChatGPT 11-mal von 21 genannten Tools (PDF-S. 278).",
+    "quelle": "Akinci, S. H., Greff, T., Ludwig, M., Kronz, A. & Zoller, F. (2026). Generative AI in Business Consulting: Identifying Effective Transformation Strategies—An IT-Consulting Case Study. In Contributions to Management Science. Springer. https://doi.org/10.1007/978-3-032-17384-3_10"
+  },
+  {
+    "id": "uc-132",
+    "taetigkeit": "schulung",
+    "kiAufgabe": "Dialogassistenz",
+    "titel": "Personalentwicklungs-Maßnahme mit ChatGPT planen",
+    "beschreibung": "16 Teilnehmer entwickeln mit ChatGPT als Gesprächspartner einen Maßnahmenplan für ein Organisationsszenario. Gut für erste Planung und Ideen, Ergebnisse aber generisch.",
+    "tool": "ChatGPT",
+    "mehrwert": "Bearbeitungszeit Median 105, Mittel 188 Minuten (S. 11), ohne Vergleich. Teilnehmer sind Doktoranden.",
+    "quelle": "Ardichvili, A., Dirani, K., Jabarkhail, S., El Mansour, W. & Aboulhosn, S. (2024). Using generative AI in human resource development: an applied research study. Human Resource Development International. https://doi.org/10.1080/13678868.2024.2337964"
+  }
+]
