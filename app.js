@@ -92,22 +92,18 @@
   function zeigeLanes(ids, treffer) {
     laneEl.innerHTML = "";
     const section = document.createElement("section");
-    section.className = "prozess";
-    section.innerHTML = '<ol class="schritte"></ol>';
-    const liste = section.querySelector(".schritte");
-    let idx = 0;
+    section.className = "gruppen";
     cfg.TAETIGKEITEN.filter(function (t) { return ids.indexOf(t.id) !== -1; }).forEach(function (t) {
       const imSchritt = treffer.filter(function (u) { return u.taetigkeit === t.id; });
-      const li = document.createElement("li");
-      li.className = "schritt" + (imSchritt.length ? " schritt--treffer" : "");
-      if (imSchritt.length) li.style.setProperty("--i", idx++);
+      if (!imSchritt.length) return;
+      const g = document.createElement("section");
+      g.className = "gruppe" + (imSchritt.length ? " gruppe--treffer" : "");
       const anzahl = imSchritt.length ? imSchritt.length + (imSchritt.length === 1 ? " Vorschlag" : " Vorschläge") : "";
-      li.innerHTML =
-        '<div class="schritt-kopf"><span class="schritt-knoten" aria-hidden="true"></span>' +
-        '<h4 class="schritt-name">' + esc(t.name) + "</h4>" +
-        '<span class="schritt-anzahl">' + anzahl + "</span></div>" +
+      g.innerHTML =
+        '<div class="gruppe-kopf"><h3 class="gruppe-name">' + esc(t.name) + "</h3>" +
+        '<span class="gruppe-anzahl">' + anzahl + "</span></div>" +
         '<ul class="usecases">' + imSchritt.map(useCaseHtml).join("") + "</ul>";
-      liste.appendChild(li);
+      section.appendChild(g);
     });
     laneEl.appendChild(section);
     const bekannt = cfg.TAETIGKEITEN.map(function (t) { return t.id; });
@@ -118,11 +114,13 @@
   function useCaseHtml(u) {
     const b = BELEG[u.beleg];
     const belegHtml = b ? '<span class="beleg beleg--' + esc(u.beleg) + '" title="' + esc(b.titel) + '">' + esc(b.text) + "</span>" : "";
-    return '<li class="usecase" data-aufgabe="' + esc(aufgabeKlasse(u.kiAufgabe)) + '"><div class="usecase-kopf"><p class="usecase-titel">' + esc(u.titel) + "</p>" +
-      '<span class="usecase-aufgabe">' + esc(u.kiAufgabe) + "</span>" + belegHtml + "</div>" +
+    return '<li class="usecase" data-aufgabe="' + esc(aufgabeKlasse(u.kiAufgabe)) + '">' +
+      '<div class="usecase-etiketten"><span class="usecase-aufgabe">' + esc(u.kiAufgabe) + "</span>" + belegHtml + "</div>" +
+      '<h4 class="usecase-titel">' + esc(u.titel) + "</h4>" +
       '<p class="usecase-mehrwert"><span class="mehrwert-label">Mehrwert</span>' + esc(u.mehrwert) + "</p>" +
+      '<details><summary>So geht es, Tool und Quelle</summary>' +
       '<dl class="usecase-fakten"><dt>So geht es</dt><dd>' + esc(u.beschreibung) + "</dd><dt>Tool</dt><dd>" + esc(u.tool) + "</dd></dl>" +
-      '<details><summary>Beleg (Quelle)</summary><p class="usecase-quelle">' + esc(u.quelle) + "</p></details></li>";
+      '<p class="usecase-quelle"><span class="mehrwert-label">Beleg</span>' + esc(u.quelle) + "</p></details></li>";
   }
 
   function aufgabeKlasse(x) { return String(x || "").toLowerCase(); }
