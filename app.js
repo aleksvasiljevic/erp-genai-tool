@@ -4,6 +4,7 @@
   const form = document.getElementById("finder");
   const statusEl = document.getElementById("status");
   const laneEl = document.getElementById("lane");
+  const liveEl = document.getElementById("ausgeblendet-live");
   let lokaleDaten = null;
 
   const BELEG = {
@@ -11,52 +12,92 @@
     einschaetzung: { text: "Einschätzung", titel: "Zahl beruht auf Schätzung, Selbstauskunft oder Aussage" },
     ohne: { text: "ohne Messwert", titel: "Quelle nennt keinen Messwert" }
   };
+  const QUALI = {
+    hoch: "Quellenqualität hoch (8 bis 10 von 10 Punkten)",
+    mittel: "Quellenqualität mittel (5 bis 7 von 10 Punkten)",
+    niedrig: "Quellenqualität niedrig (0 bis 4 von 10 Punkten)"
+  };
 
   formularAufbauen();
+  zeigeLanes([], []);
+  setzeStatus("Wählen Sie links Ihre Ausgangslage und zeigen Sie die passenden Vorschläge an.");
   zaehleVorab();
-  zeigeLanes(cfg.TAETIGKEITEN.map(function (t) { return t.id; }), []);
-  setzeStatus("Wählen Sie links Ihre Ausgangslage und zeigen Sie die passenden Use Cases an.");
   form.addEventListener("submit", beimAbsenden);
+  form.addEventListener("change", aktualisiereLive);
 
   function formularAufbauen() {
     const g = document.getElementById("taetigkeiten-optionen");
+    const leiste = document.getElementById("taetigkeiten-leiste");
     cfg.TAETIGKEITEN.forEach(function (t) {
       g.insertAdjacentHTML("beforeend", '<label class="chip"><input type="checkbox" name="taetigkeit" value="' + esc(t.id) + '"><span>' + esc(t.name) + ' <em class="chip-zahl" data-taetigkeit="' + esc(t.id) + '"></em></span></label>');
+      if (leiste) leiste.insertAdjacentHTML("beforeend", "<span>" + esc(t.name) + "</span>");
     });
     const a = document.getElementById("aufgaben-optionen");
     cfg.KI_AUFGABEN.forEach(function (x) {
-      a.insertAdjacentHTML("beforeend", '<label class="chip chip--aufgabe" data-aufgabe="' + esc(aufgabeKlasse(x)) + '"><input type="checkbox" name="genutzt" value="' + esc(x) + '"><span><i class="punkt" aria-hidden="true"></i>' + esc(x) + "</span></label>");
+      a.insertAdjacentHTML("beforeend", '<label class="chip chip--aufgabe" data-aufgabe="' + esc(aufgabeKlasse(x)) + '" data-name="' + esc(x) + '"><input type="checkbox" name="genutzt" value="' + esc(x) + '"><span><i class="punkt" aria-hidden="true"></i>' + esc(x) + ' <em class="chip-zahl" data-aufgabe-zahl="' + esc(x) + '"></em></span></label>');
     });
   }
 
-  // Zahlen in den Filtern und im Kopf aus data.json (nur ohne API)
   async function zaehleVorab() {
     if (cfg.API_URL) return;
     try {
       const r = await fetch("data.json");
       if (!r.ok) return;
       lokaleDaten = await r.json();
-      const kz = document.getElementById("kz-usecases");
-      if (kz) kz.textContent = lokaleDaten.length;
-      document.querySelectorAll(".chip-zahl").forEach(function (el) {
-        const n = lokaleDaten.filter(function (u) { return u.taetigkeit === el.dataset.taetigkeit; }).length;
-        el.textContent = n;
+      setzeText("kz-usecases", lokaleDaten.length);
+      setzeText("kz-gemessen", lokaleDaten.filter(function (u) { return u.beleg === "gemessen"; }).length);
+      document.querySelectorAll("[data-taetigkeit].chip-zahl").forEach(function (el) {
+        el.textContent = lokaleDaten.filter(function (u) { return u.taetigkeit === el.dataset.taetigkeit; }).length;
       });
+      document.querySelectorAll(".chip--aufgabe").forEach(function (chip) {
+        const n = lokaleDaten.filter(function (u) { return u.kiAufgabe === chip.dataset.name; }).length;
+        const el = chip.querySelector(".chip-zahl");
+        if (n === 0) {
+          chip.classList.add("chip--leer");
+          chip.querySelector("input").disabled = true;
+          chip.title = "In der Literaturrecherche wurde keine Anwendung zu dieser KI-Aufgabe gefunden.";
+          el.textContent = "keine Use Cases gefunden";
+        } else {
+          el.textContent = n;
+        }
+      });
+      zeigeLanes(cfg.TAETIGKEITEN.map(function (t) { return t.id; }), []);
+      aktualisiereLive();
     } catch (e) { /* Zahlen sind nur Zusatz */ }
+  }
+
+  function leseAuswahl() {
+    const d = new FormData(form);
+    const gewaehlt = d.getAll("taetigkeit");
+    return { genutzt: d.getAll("genutzt"), taetigkeiten: gewaehlt.length ? gewaehlt : cfg.TAETIGKEITEN.map(function (t) { return t.id; }) };
+  }
+
+  function zaehleAusgeblendet(auswahl) {
+    if (!lokaleDaten) return null;
+    return lokaleDaten.filter(function (u) {
+      return auswahl.taetigkeiten.indexOf(u.taetigkeit) !== -1 && auswahl.genutzt.indexOf(u.kiAufgabe) !== -1;
+    }).length;
+  }
+
+  function aktualisiereLive() {
+    const auswahl = leseAuswahl();
+    const n = zaehleAusgeblendet(auswahl);
+    liveEl.textContent = (n === null || !auswahl.genutzt.length) ? "" : "Aktuell: " + n + (n === 1 ? " Vorschlag" : " Vorschläge") + " ausgeblendet.";
   }
 
   async function beimAbsenden(event) {
     event.preventDefault();
-    const d = new FormData(form);
-    const gewaehlt = d.getAll("taetigkeit");
-    const auswahl = { genutzt: d.getAll("genutzt"), taetigkeiten: gewaehlt.length ? gewaehlt : cfg.TAETIGKEITEN.map(function (t) { return t.id; }) };
-    setzeStatus("Use Cases werden geladen …");
+    const auswahl = leseAuswahl();
+    setzeStatus("Vorschläge werden geladen …");
     try {
       const treffer = await ladeUseCases(auswahl);
       zeigeLanes(auswahl.taetigkeiten, treffer);
-      setzeStatus(treffer.length === 0
+      const aus = zaehleAusgeblendet(auswahl);
+      let text = treffer.length === 0
         ? "Für diese Auswahl gibt es keine weiteren Vorschläge. Wählen Sie weniger bereits genutzte KI-Aufgaben."
-        : treffer.length + (treffer.length === 1 ? " Vorschlag passt" : " Vorschläge passen") + " zu Ihrer Auswahl.");
+        : treffer.length + (treffer.length === 1 ? " Vorschlag passt" : " Vorschläge passen") + " zu Ihrer Auswahl.";
+      if (aus) text += " " + aus + (aus === 1 ? " weiterer ist" : " weitere sind") + " ausgeblendet, weil Sie " + liste(auswahl.genutzt) + " bereits nutzen.";
+      setzeStatus(text);
       if (window.matchMedia("(max-width: 52rem)").matches) statusEl.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (err) {
       console.error(err);
@@ -97,34 +138,43 @@
       const imSchritt = treffer.filter(function (u) { return u.taetigkeit === t.id; });
       if (!imSchritt.length) return;
       const g = document.createElement("section");
-      g.className = "gruppe" + (imSchritt.length ? " gruppe--treffer" : "");
-      const anzahl = imSchritt.length ? imSchritt.length + (imSchritt.length === 1 ? " Vorschlag" : " Vorschläge") : "";
+      g.className = "gruppe";
       g.innerHTML =
         '<div class="gruppe-kopf"><h3 class="gruppe-name">' + esc(t.name) + "</h3>" +
-        '<span class="gruppe-anzahl">' + anzahl + "</span></div>" +
+        '<span class="gruppe-anzahl">' + imSchritt.length + (imSchritt.length === 1 ? " Vorschlag" : " Vorschläge") + "</span></div>" +
         '<ul class="usecases">' + imSchritt.map(useCaseHtml).join("") + "</ul>";
       section.appendChild(g);
     });
     laneEl.appendChild(section);
-    const bekannt = cfg.TAETIGKEITEN.map(function (t) { return t.id; });
-    const unbekannt = treffer.filter(function (u) { return bekannt.indexOf(u.taetigkeit) === -1; });
-    if (unbekannt.length) console.warn("Use Cases mit unbekannter Tätigkeit (in config.js ergänzen):", unbekannt.map(function (u) { return u.id; }));
+  }
+
+  function ersterSatz(text) {
+    const s = String(text || "").trim();
+    const m = s.match(/^.*?(?<!\b(?:z|B|a|ca|S|bzw|vs|u|d|Abschn|Tab|Nr|o|J|al|bspw|ggf|inkl|Mio|Min|max|min|Std|ISO))\.(?=\s+[A-ZÄÖÜ„"])/);
+    return m ? m[0] : s;
   }
 
   function useCaseHtml(u) {
     const b = BELEG[u.beleg];
-    const belegHtml = b ? '<span class="beleg beleg--' + esc(u.beleg) + '" title="' + esc(b.titel) + '">' + esc(b.text) + "</span>" : "";
+    const belegHtml = b ? '<span class="etikett beleg beleg--' + esc(u.beleg) + '" title="' + esc(b.titel) + '">' + esc(b.text) + "</span>" : "";
+    const qHtml = u.qualitaet ? '<span class="etikett quali quali--' + esc(u.qualitaet) + '" title="' + esc(QUALI[u.qualitaet] || "") + '">Quelle ' + esc(u.qualitaet) + "</span>" : "";
+    const satz = ersterSatz(u.beschreibung);
+    const mehr = satz.length < String(u.beschreibung).trim().length;
     return '<li class="usecase" data-aufgabe="' + esc(aufgabeKlasse(u.kiAufgabe)) + '">' +
-      '<div class="usecase-etiketten"><span class="usecase-aufgabe">' + esc(u.kiAufgabe) + "</span>" + belegHtml + "</div>" +
+      '<div class="usecase-etiketten"><span class="etikett aufgabe"><i class="punkt" aria-hidden="true"></i>' + esc(u.kiAufgabe) + "</span>" + belegHtml + qHtml + "</div>" +
       '<h4 class="usecase-titel">' + esc(u.titel) + "</h4>" +
-      '<p class="usecase-mehrwert"><span class="mehrwert-label">Mehrwert</span>' + esc(u.mehrwert) + "</p>" +
-      '<details><summary>So geht es, Tool und Quelle</summary>' +
-      '<dl class="usecase-fakten"><dt>So geht es</dt><dd>' + esc(u.beschreibung) + "</dd><dt>Tool</dt><dd>" + esc(u.tool) + "</dd></dl>" +
-      '<p class="usecase-quelle"><span class="mehrwert-label">Beleg</span>' + esc(u.quelle) + "</p></details></li>";
+      '<div class="usecase-mehrwert"><span class="label">Mehrwert</span>' + esc(u.mehrwertKurz || u.mehrwert) + "</div>" +
+      '<div class="usecase-so"><span class="label">So geht es</span>' + esc(satz) + "</div>" +
+      '<details><summary>Details, Tool und Quelle</summary>' +
+      (mehr ? '<p class="detail"><span class="label">Weiter im Ablauf</span>' + esc(String(u.beschreibung).trim().slice(satz.length).trim()) + "</p>" : "") +
+      '<p class="detail"><span class="label">Tool</span>' + esc(u.tool) + "</p>" +
+      (u.mehrwertKurz ? '<p class="detail"><span class="label">Fachwerte aus der Quelle</span>' + esc(u.mehrwert) + "</p>" : "") +
+      '<p class="detail detail--quelle"><span class="label">Quelle</span>' + esc(u.quelle) + "</p></details></li>";
   }
 
+  function liste(a) { return a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " und " + a[a.length - 1]; }
+  function setzeText(id, w) { const el = document.getElementById(id); if (el) el.textContent = w; }
   function aufgabeKlasse(x) { return String(x || "").toLowerCase(); }
-
   function setzeStatus(text, fehler) { statusEl.textContent = text; statusEl.classList.toggle("status--fehler", Boolean(fehler)); }
   function esc(w) { return String(w == null ? "" : w).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
 })();

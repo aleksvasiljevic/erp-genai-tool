@@ -6,47 +6,76 @@
   <title>Use-Case-Finder: Generative KI in der ERP-Beratung</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="kopf">
-    <div class="kopf-innen">
-      <p class="kopf-marke">WI-Projekt WS26-02 · TH Köln</p>
-      <h1>Wo kann generative KI Ihre Beratertätigkeiten unterstützen?</h1>
-      <p class="kopf-text">Wählen Sie Ihre Tätigkeiten und die KI-Aufgaben, die Sie schon nutzen. Der Finder schlägt Anwendungen vor, die Sie noch nicht nutzen, erklärt, wie man sie konkret einsetzt, und belegt sie mit der Quelle.</p>
-      <ul class="kennzahlen" id="kennzahlen" aria-label="Datengrundlage">
-        <li><strong id="kz-usecases">112</strong><span>Use Cases</span></li>
-        <li><strong>165</strong><span>Quellen</span></li>
-        <li><strong>10</strong><span>Tätigkeiten</span></li>
-      </ul>
+  <header class="hero">
+    <nav class="nav">
+      <div class="nav-links"><a href="#projekt">Über das Projekt</a><a href="#methodik">Methodik</a></div>
+      <span class="marke">GENAI&nbsp;FINDER</span>
+      <a class="nav-knopf" href="#finder-bereich">Zum Finder</a>
+    </nav>
+    <div class="hero-inhalt">
+      <h1>Generative KI für Ihren Beratungsalltag.</h1>
+      <p class="hero-text">Wählen Sie Ihre Tätigkeiten und die KI-Aufgaben, die Sie schon nutzen. Der Finder zeigt Anwendungen, die Sie noch nicht nutzen, erklärt sie und belegt sie mit der Quelle.</p>
+      <div class="hero-knoepfe">
+        <a class="knopf knopf--hell" href="#finder-bereich">Vorschläge finden <span aria-hidden="true">→</span></a>
+        <a class="knopf knopf--rand" href="#methodik">Methodik</a>
+      </div>
     </div>
   </header>
 
-  <main class="layout">
-    <form id="finder" class="finder" novalidate>
-      <fieldset class="feld">
-        <legend>Ihre Tätigkeiten (keine Auswahl = alle)</legend>
-        <div id="taetigkeiten-optionen" class="chips"></div>
-      </fieldset>
+  <div class="leiste" id="taetigkeiten-leiste" aria-hidden="true"></div>
 
-      <fieldset class="feld">
-        <legend>Diese KI-Aufgaben nutzen Sie bereits</legend>
-        <div id="aufgaben-optionen" class="chips"></div>
-      </fieldset>
+  <section class="projekt" id="projekt">
+    <span class="projekt-wort" aria-hidden="true">FINDER</span>
+    <p class="projekt-text">Der Finder fasst eine systematische Literaturrecherche zusammen. Jede Anwendung stammt aus einer geprüften Quelle und zeigt, was sie im Beratungsalltag bringt, wie man sie einsetzt und wie gut der Beleg ist.</p>
+    <ul class="kennzahlen" aria-label="Datengrundlage">
+      <li><strong id="kz-usecases">112</strong><span>Use Cases</span></li>
+      <li><strong>165</strong><span>Quellen</span></li>
+      <li><strong id="kz-gemessen">67</strong><span>mit gemessenem Effekt</span></li>
+      <li><strong>10</strong><span>Beratertätigkeiten</span></li>
+    </ul>
+  </section>
 
-      <button type="submit" class="absenden">Vorschläge anzeigen</button>
-    </form>
+  <main class="finder-bereich" id="finder-bereich">
+    <h2 class="bereich-titel">Was passt zu Ihrer Arbeit?</h2>
+    <div class="layout">
+      <form id="finder" class="finder" novalidate>
+        <fieldset class="feld">
+          <legend>Ihre Tätigkeiten <span class="legend-zusatz">keine Auswahl = alle</span></legend>
+          <div id="taetigkeiten-optionen" class="chips"></div>
+        </fieldset>
+        <fieldset class="feld">
+          <legend>Diese KI-Aufgaben nutzen Sie bereits</legend>
+          <p class="feld-hinweis">Vorschläge mit diesen Aufgaben werden ausgeblendet. <span id="ausgeblendet-live"></span></p>
+          <div id="aufgaben-optionen" class="chips"></div>
+        </fieldset>
+        <button type="submit" class="absenden">Vorschläge anzeigen <span aria-hidden="true">→</span></button>
+      </form>
 
-    <section class="ergebnis" aria-labelledby="ergebnis-titel">
-      <h2 id="ergebnis-titel" class="visuell-versteckt">Ergebnis</h2>
-      <p id="status" class="status" role="status" aria-live="polite"></p>
-      <div id="lane" class="lane"></div>
-    </section>
+      <section class="ergebnis" aria-labelledby="ergebnis-titel">
+        <h2 id="ergebnis-titel" class="visuell-versteckt">Ergebnis</h2>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <div id="lane" class="lane"></div>
+      </section>
+    </div>
   </main>
 
-  <footer class="fuss">
-    <p>Anwendung aus dem WI-Projekt WS26-02 an der TH Köln. Grundlage: 165 Quellen und 112 Use Cases. Quellen und Methodik siehe Projektbericht.</p>
+  <footer class="fuss" id="methodik">
+    <div class="fuss-spalte">
+      <h3>Methodik</h3>
+      <p>Systematische Suche in Fachdatenbanken, zweistufiges Screening nach festen Ein- und Ausschlusskriterien und eine Qualitätsbewertung jeder Quelle (Quellentyp, Methode, Belege, Themenrelevanz, Transparenz; hoch, mittel oder niedrig).</p>
+    </div>
+    <div class="fuss-spalte">
+      <h3>Belegstärke</h3>
+      <p><b>gemessen</b>: Effekt in der Quelle mit Zahlen gemessen. <b>Einschätzung</b>: Zahl beruht auf Schätzung oder Selbstauskunft. <b>ohne Messwert</b>: Quelle nennt keinen Messwert.</p>
+    </div>
+    <div class="fuss-spalte">
+      <h3>Projekt</h3>
+      <p>WI-Projekt WS26-02 an der TH Köln. Quellen und Vorgehen siehe Projektbericht.</p>
+    </div>
   </footer>
 
   <script src="config.js"></script>
