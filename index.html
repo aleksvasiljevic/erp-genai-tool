@@ -4,7 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Use-Case-Finder: Generative KI in der ERP-Beratung</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23070707'/%3E%3Crect x='4' y='4' width='7' height='7' rx='1' fill='%23fff'/%3E%3Crect x='13' y='4' width='7' height='7' rx='1' fill='%23fff' fill-opacity='.55'/%3E%3Crect x='4' y='13' width='7' height='7' rx='1' fill='%23fff' fill-opacity='.35'/%3E%3Crect x='13' y='13' width='7' height='7' rx='1' fill='%23fff' fill-opacity='.8'/%3E%3C/svg%3E">
+  <meta name="description" content="Use-Case-Finder: Anwendungen generativer KI für den Beratungsalltag funktionaler ERP-Berater, belegt durch 165 bewertete Quellen.">
+  <meta name="theme-color" content="#070707">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -62,7 +64,12 @@
           <p class="feld-hinweis">Vorschläge mit diesen Aufgaben werden ausgeblendet. <span id="ausgeblendet-live"></span></p>
           <div id="aufgaben-optionen" class="chips"></div>
         </fieldset>
+        <fieldset class="feld">
+          <legend>Anzeige</legend>
+          <div class="chips"><label class="chip"><input type="checkbox" name="nurmesswert" value="1"><span>Nur Vorschläge mit Messwert</span></label></div>
+        </fieldset>
         <button type="submit" class="absenden">Vorschläge anzeigen <span aria-hidden="true">→</span></button>
+        <button type="button" id="zuruecksetzen" class="zurueck">Auswahl zurücksetzen</button>
       </form>
 
       <section class="ergebnis" aria-labelledby="ergebnis-titel">

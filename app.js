@@ -27,6 +27,14 @@
   zaehleVorab();
   form.addEventListener("submit", beimAbsenden);
   form.addEventListener("change", aktualisiereLive);
+  const zurueck = document.getElementById("zuruecksetzen");
+  if (zurueck) zurueck.addEventListener("click", function () {
+    form.reset();
+    aktualisiereLive();
+    zeigeLanes(cfg.TAETIGKEITEN.map(function (t) { return t.id; }), []);
+    if (lokaleDaten) zeigeBeispiele();
+    else setzeStatus("Wählen Sie links Ihre Ausgangslage und zeigen Sie die passenden Vorschläge an.");
+  });
 
   function formularAufbauen() {
     const g = document.getElementById("taetigkeiten-optionen");
@@ -92,7 +100,7 @@
   function leseAuswahl() {
     const d = new FormData(form);
     const gewaehlt = d.getAll("taetigkeit");
-    return { genutzt: d.getAll("genutzt"), taetigkeiten: gewaehlt.length ? gewaehlt : cfg.TAETIGKEITEN.map(function (t) { return t.id; }) };
+    return { genutzt: d.getAll("genutzt"), nurMesswert: d.get("nurmesswert") === "1", taetigkeiten: gewaehlt.length ? gewaehlt : cfg.TAETIGKEITEN.map(function (t) { return t.id; }) };
   }
 
   function zaehleAusgeblendet(auswahl) {
@@ -113,12 +121,15 @@
     const auswahl = leseAuswahl();
     setzeStatus("Vorschläge werden geladen …");
     try {
-      const treffer = await ladeUseCases(auswahl);
+      let treffer = await ladeUseCases(auswahl);
+      if (auswahl.nurMesswert) treffer = treffer.filter(function (u) { return u.beleg === "gemessen"; });
       zeigeLanes(auswahl.taetigkeiten, treffer);
       const aus = zaehleAusgeblendet(auswahl);
       let text = treffer.length === 0
         ? "Für diese Auswahl gibt es keine weiteren Vorschläge. Wählen Sie weniger bereits genutzte KI-Aufgaben."
         : treffer.length + (treffer.length === 1 ? " Vorschlag passt" : " Vorschläge passen") + " zu Ihrer Auswahl.";
+      if (auswahl.nurMesswert) text += " Es werden nur Vorschläge mit Messwert gezeigt.";
+      if (treffer.length > 1) text += " Sortiert nach Beleg, dann nach Quellenqualität.";
       if (aus) text += " " + aus + (aus === 1 ? " weiterer ist" : " weitere sind") + " ausgeblendet, weil Sie " + liste(auswahl.genutzt) + " bereits nutzen.";
       setzeStatus(text);
       if (window.matchMedia("(max-width: 52rem)").matches) statusEl.scrollIntoView({ behavior: "smooth", block: "start" });

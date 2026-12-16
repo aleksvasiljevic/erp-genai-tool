@@ -7,7 +7,8 @@
   --schrift: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; background: var(--bg); }
+html { background: var(--bg); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body { margin: 0; background: var(--bg); color: var(--weiss); font-family: var(--schrift); font-size: 1rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4, p, ol, ul { margin: 0; }
 ol, ul { padding: 0; list-style: none; }
@@ -90,6 +91,8 @@ a { color: inherit; }
 .punkt { flex: none; width: .45rem; height: .45rem; border-radius: 50%; background: #bdbdbd; }
 .absenden { display: flex; justify-content: center; gap: .5rem; width: 100%; padding: .85rem 1rem; border: 0; border-radius: 999px; background: #fff; color: #000; font: 500 .9375rem var(--schrift); cursor: pointer; transition: background .15s; }
 .absenden:hover { background: #dcdcdc; }
+.zurueck { display: block; margin: 1rem auto 0; padding: .25rem .5rem; border: 0; background: none; color: var(--grau-h); font: 400 .8125rem var(--schrift); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.zurueck:hover { color: #fff; }
 
 /* Ergebnis */
 .status { margin-bottom: 1.5rem; color: var(--grau-h); font-size: .9375rem; }
