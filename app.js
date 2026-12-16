@@ -203,3 +203,4 @@
   function setzeStatus(text, fehler) { statusEl.textContent = text; statusEl.classList.toggle("status--fehler", Boolean(fehler)); }
   function esc(w) { return String(w == null ? "" : w).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
 })();
+
