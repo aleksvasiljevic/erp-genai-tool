@@ -301,3 +301,10 @@ html { scroll-padding-top: 4.5rem; }
 }
 .schritte .glas:hover, .kennzahlen .glas:hover { transform: none; border-color: inherit; }
 .kennzahlen strong { min-width: 0; }
+
+/* ===== Fußbereich bündig zum Inhalt ===== */
+.fuss, .recht { max-width: 76rem; padding-left: 0; padding-right: 0; }
+.fuss { margin-top: 5rem; border-top-color: var(--linie-2); }
+.recht p { color: #a3a3a3; }
+@media (max-width: 80rem) { .fuss, .recht { margin-left: 2rem; margin-right: 2rem; max-width: none; } }
+@media (max-width: 52rem) { .fuss, .recht { margin-left: 1rem; margin-right: 1rem; grid-template-columns: 1fr; } }
