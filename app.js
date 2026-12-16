@@ -18,6 +18,9 @@
     niedrig: "Quellenqualität niedrig (0 bis 4 von 10 Punkten)"
   };
 
+  const RANG_BELEG = { gemessen: 1, einschaetzung: 2, ohne: 3 };
+  const RANG_QUALI = { hoch: 1, mittel: 2, niedrig: 3 };
+
   formularAufbauen();
   zeigeLanes([], []);
   setzeStatus("Wählen Sie links Ihre Ausgangslage und zeigen Sie die passenden Vorschläge an.");
@@ -135,7 +138,9 @@
     const section = document.createElement("section");
     section.className = "gruppen";
     cfg.TAETIGKEITEN.filter(function (t) { return ids.indexOf(t.id) !== -1; }).forEach(function (t) {
-      const imSchritt = treffer.filter(function (u) { return u.taetigkeit === t.id; });
+      const imSchritt = treffer.filter(function (u) { return u.taetigkeit === t.id; }).sort(function (a, b) {
+        return (RANG_BELEG[a.beleg] || 9) - (RANG_BELEG[b.beleg] || 9) || (RANG_QUALI[a.qualitaet] || 9) - (RANG_QUALI[b.qualitaet] || 9);
+      });
       if (!imSchritt.length) return;
       const g = document.createElement("section");
       g.className = "gruppe";
