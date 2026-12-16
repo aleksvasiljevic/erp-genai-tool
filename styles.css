@@ -248,3 +248,36 @@ html { scroll-padding-top: 4.5rem; }
 .finder .chip--leer:hover span { background: transparent; }
 .finder .chip input:focus-visible + span { outline: 2px solid #fff; outline-offset: -2px; }
 .usecase-mehrwert { padding: .15rem 0 .15rem .9rem; background: none; border-left: 2px solid #3d3d3d; border-radius: 0; }
+
+/* ===== Vorschläge als Zeilen statt Karten (Berichts-Look) ===== */
+.usecases { display: block; border-top: 1px solid var(--linie-2); }
+.usecase { display: grid; grid-template-columns: 12.5rem minmax(0, 1fr); column-gap: 2.5rem; row-gap: .9rem; align-items: start; padding: 1.75rem 0; background: none; border: 0; border-bottom: 1px solid var(--linie); border-radius: 0; box-shadow: none; }
+.usecase:hover { border-color: var(--linie); }
+.usecase > * { grid-column: 2; min-width: 0; }
+.usecase-kz { grid-column: 1; grid-row: 1; }
+.usecase-etiketten { grid-column: 1; grid-row: 2; display: flex; flex-direction: column; flex-wrap: nowrap; gap: .3rem; align-items: flex-start; }
+.usecase:not(:has(.usecase-kz)) .usecase-etiketten { grid-row: 1; }
+.usecase-titel { grid-row: 1; font-size: 1.1875rem; max-width: 40rem; }
+.usecase-mehrwert, .usecase-so { max-width: 40rem; }
+.usecase details { max-width: 40rem; }
+.usecase-kz b { font-size: 2.4rem; }
+.etikett { padding: 0; border: 0; border-radius: 0; background: none; font-size: .8125rem; color: #bdbdbd; white-space: normal; }
+.etikett.beleg::before, .etikett.quali::before { content: ""; width: .5rem; height: .5rem; margin-right: .1rem; border-radius: 50%; background: currentColor; flex: none; }
+.beleg--gemessen { color: #86efac; }
+.beleg--einschaetzung { color: #fcd34d; }
+.beleg--ohne { color: #9a9a9a; }
+.quali--hoch { color: #e8e8e8; }
+.quali--mittel { color: #a8a8a8; }
+.quali--niedrig { color: #fca5a5; }
+.usecase-mehrwert { font-size: 1rem; }
+@media (max-width: 52rem) {
+  .usecase { grid-template-columns: 1fr; padding: 1.4rem 0; }
+  .usecase > *, .usecase-kz, .usecase-etiketten, .usecase-titel { grid-column: 1; grid-row: auto; }
+  .usecase-etiketten { flex-direction: row; flex-wrap: wrap; gap: .3rem 1rem; }
+}
+@media print { .usecase { display: block; } .usecase-etiketten { flex-direction: row; gap: 0 1rem; } }
+.usecases { border-top: 0; }
+.usecase-etiketten { grid-row: 2 / span 4; }
+.usecase:not(:has(.usecase-kz)) .usecase-etiketten { grid-row: 1 / span 5; }
+.usecase { row-gap: .85rem; padding: 1.6rem 0; }
+@media (max-width: 52rem) { .usecase-etiketten, .usecase:not(:has(.usecase-kz)) .usecase-etiketten { grid-row: auto; } }
