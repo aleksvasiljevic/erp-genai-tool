@@ -215,4 +215,38 @@
   function aufgabeKlasse(x) { return String(x || "").toLowerCase(); }
   function setzeStatus(text, fehler) { statusEl.textContent = text; statusEl.classList.toggle("status--fehler", Boolean(fehler)); }
   function esc(w) { return String(w == null ? "" : w).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
+
+  // Dezente Animationen: nur ohne "Bewegung reduzieren" und nur mit IntersectionObserver
+  (function animationen() {
+    if (!("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.documentElement.classList.add("anim");
+    const einblenden = new IntersectionObserver(function (eintraege) {
+      eintraege.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("sichtbar"); einblenden.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll(".abschnitt, .bereich-kopf, .layout, .fuss, .recht").forEach(function (el) {
+      el.classList.add("vor");
+      einblenden.observe(el);
+    });
+    const zaehler = new IntersectionObserver(function (eintraege) {
+      eintraege.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        zaehler.unobserve(e.target);
+        hochzaehlen(e.target);
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll(".kennzahlen strong").forEach(function (el) { zaehler.observe(el); });
+    function hochzaehlen(el) {
+      const ziel = parseInt(el.textContent, 10);
+      if (!ziel) return;
+      const dauer = 900, start = performance.now();
+      (function schritt(jetzt) {
+        const t = Math.min(1, (jetzt - start) / dauer);
+        el.textContent = Math.round(ziel * (1 - Math.pow(1 - t, 3)));
+        if (t < 1) requestAnimationFrame(schritt); else el.textContent = ziel;
+      })(start);
+    }
+  })();
 })();
