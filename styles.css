@@ -354,3 +354,15 @@ body { background: transparent; }
 .usecase summary:hover::after { background: #fff; color: #000; }
 .usecase details[open] summary::after { content: "\2212"; }
 @media print { .usecase summary::after { display: none; } .usecase-titel { cursor: auto; } }
+
+/* ===== Auswahl: Knopf immer sichtbar, Spalte scrollt bei kleiner Fensterhöhe in sich ===== */
+.finder { max-height: calc(100vh - 2.5rem); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #333 transparent; }
+.finder .chip span { padding-top: .5rem; padding-bottom: .5rem; }
+.finder .feld { margin-bottom: 1.4rem; }
+.aktionen { position: sticky; bottom: -1.5rem; z-index: 3; margin: 0 -1.5rem -1.5rem; padding: 1.4rem 1.5rem 1.25rem; background: linear-gradient(180deg, rgba(13,13,13,0), #0d0d0d 32%); }
+.aktionen .zurueck { margin-top: .6rem; }
+@media (max-width: 52rem) {
+  .finder { max-height: none; overflow: visible; }
+  .aktionen { position: static; margin: 0; padding: 0; background: none; }
+}
+@media (min-width: 52.01rem) { .finder { top: 4.75rem; max-height: calc(100vh - 5.75rem); } }

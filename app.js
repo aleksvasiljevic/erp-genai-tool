@@ -25,10 +25,15 @@
   zeigeLanes([], []);
   setzeStatus("Wählen Sie links Ihre Ausgangslage und zeigen Sie die passenden Vorschläge an.");
   zaehleVorab();
-  form.addEventListener("submit", beimAbsenden);
-  form.addEventListener("change", aktualisiereLive);
+  form.addEventListener("submit", function (e) { e.preventDefault(); zeigeErgebnis({ senden: true, scrollen: true }); });
+  form.addEventListener("change", function (e) {
+    if (e.target && e.target.name === "einwilligung") return;
+    aktualisiereLive();
+    autoAktualisieren();
+  });
   const zurueck = document.getElementById("zuruecksetzen");
   if (zurueck) zurueck.addEventListener("click", function () {
+    laufnr++;
     form.reset();
     aktualisiereLive();
     zeigeLanes(cfg.TAETIGKEITEN.map(function (t) { return t.id; }), []);
@@ -94,7 +99,7 @@
       '<div class="gruppe-kopf"><h3 class="gruppe-name">Beispiele mit Messwert</h3>' +
       '<span class="gruppe-anzahl">' + beispiele.length + " von " + lokaleDaten.length + " Use Cases</span></div>" +
       '<ul class="usecases">' + beispiele.map(useCaseHtml).join("") + "</ul></section></section>";
-    setzeStatus("Wählen Sie links Ihre Tätigkeiten und die KI-Aufgaben, die Sie schon nutzen, und zeigen Sie die passenden Vorschläge an. Hier vorab ein paar Beispiele.");
+    setzeStatus("Wählen Sie links Ihre Tätigkeiten und die KI-Aufgaben, die Sie schon nutzen. Die passenden Vorschläge erscheinen sofort. Hier vorab ein paar Beispiele.");
   }
 
   function leseAuswahl() {
@@ -170,14 +175,32 @@
     });
     return zeilen.join("\n").trim();
   }
+  // Zwischenablage: erst die moderne Schnittstelle, sonst der ältere Weg über ein verstecktes Textfeld
+  function kopiereText(text) {
+    function alt() {
+      return new Promise(function (ok) {
+        try {
+          const t = document.createElement("textarea");
+          t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.top = "-1000px";
+          document.body.appendChild(t); t.select();
+          const r = document.execCommand("copy");
+          document.body.removeChild(t);
+          ok(!!r);
+        } catch (e) { ok(false); }
+      });
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }, alt);
+    }
+    return alt();
+  }
   function initWerkzeuge() {
     const k = document.getElementById("kopieren"), d = document.getElementById("drucken"), s = document.getElementById("werkzeug-status");
     if (!k || !d) return;
     k.addEventListener("click", function () {
       const text = listeAlsText();
       const fertig = function (ok) { s.textContent = ok ? "Kopiert." : "Kopieren nicht möglich. Bitte die Liste markieren und mit Strg+C kopieren."; };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { fertig(true); }, function () { fertig(false); });
-      else fertig(false);
+      kopiereText(text).then(fertig);
     });
     d.addEventListener("click", function () { window.print(); });
     let geoeffnet = [];
@@ -197,12 +220,27 @@
     if (r) r.addEventListener("click", function () { zeigeWerkzeuge(false); });
   }
 
-  async function beimAbsenden(event) {
-    event.preventDefault();
+  // Sofort-Aktualisierung: jede Änderung an der Auswahl zeigt gleich die passenden Vorschläge (ohne Speichern, ohne Scrollen)
+  function autoAktualisieren() {
+    const d = new FormData(form);
+    if (!d.getAll("taetigkeit").length && !d.getAll("genutzt").length && d.get("nurmesswert") !== "1") {
+      laufnr++;
+      zeigeLanes(cfg.TAETIGKEITEN.map(function (t) { return t.id; }), []);
+      if (lokaleDaten) zeigeBeispiele();
+      zeigeWerkzeuge(false);
+      return;
+    }
+    zeigeErgebnis({ senden: false, scrollen: false });
+  }
+
+  let laufnr = 0;
+  async function zeigeErgebnis(opt) {
+    const nr = ++laufnr;
     const auswahl = leseAuswahl();
     setzeStatus("Vorschläge werden geladen …");
     try {
       let treffer = await ladeUseCases(auswahl);
+      if (nr !== laufnr) return;
       if (auswahl.nurMesswert) treffer = treffer.filter(function (u) { return u.beleg === "gemessen"; });
       zeigeLanes(auswahl.taetigkeiten, treffer);
       const aus = zaehleAusgeblendet(auswahl);
@@ -213,10 +251,11 @@
       if (treffer.length > 1) text += " Sortiert nach Beleg, dann nach Quellenqualität.";
       if (aus) text += " " + aus + (aus === 1 ? " weiterer ist" : " weitere sind") + " ausgeblendet, weil Sie " + liste(auswahl.genutzt) + " bereits nutzen.";
       setzeStatus(text);
-      sendeAuswahl(auswahl, treffer.length);
+      if (opt.senden) sendeAuswahl(auswahl, treffer.length);
       zeigeWerkzeuge(treffer.length > 0);
-      if (window.matchMedia("(max-width: 52rem)").matches) statusEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (opt.scrollen && window.matchMedia("(max-width: 52rem)").matches) statusEl.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (err) {
+      if (nr !== laufnr) return;
       console.error(err);
       laneEl.innerHTML = "";
       setzeStatus(cfg.API_URL
