@@ -7,6 +7,11 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23070707'/%3E%3Crect x='4' y='4' width='7' height='7' rx='1' fill='%23fff'/%3E%3Crect x='13' y='4' width='7' height='7' rx='1' fill='%23fff' fill-opacity='.55'/%3E%3Crect x='4' y='13' width='7' height='7' rx='1' fill='%23fff' fill-opacity='.35'/%3E%3Crect x='13' y='13' width='7' height='7' rx='1' fill='%23fff' fill-opacity='.8'/%3E%3C/svg%3E">
   <meta name="description" content="Use-Case-Finder: Anwendungen generativer KI für den Beratungsalltag funktionaler ERP-Berater, belegt durch 165 bewertete Quellen.">
   <meta name="theme-color" content="#070707">
+  <script>
+    // Seite immer oben öffnen (auch nach Neuladen), außer die Adresse enthält einen Sprung (#...)
+    try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
+    window.addEventListener("pageshow", function () { if (!location.hash) window.scrollTo(0, 0); });
+  </script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Use-Case-Finder: Generative KI im Beratungsalltag">
   <meta property="og:description" content="Anwendungen generativer KI für funktionale ERP-Berater, belegt durch 165 bewertete Quellen.">
