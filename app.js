@@ -8,7 +8,7 @@
   let lokaleDaten = null;
 
   const BELEG = {
-    gemessen: { text: "gemessen", titel: "Effekt in der Quelle mit Zahlen gemessen" },
+    gemessen: { text: "gemessen", titel: "Kennzahl in der Quelle mit Zahlen gemessen (z. B. Zeit oder Genauigkeit)" },
     einschaetzung: { text: "Einschätzung", titel: "Zahl beruht auf Schätzung, Selbstauskunft oder Aussage" },
     ohne: { text: "ohne Messwert", titel: "Quelle nennt keinen Messwert" }
   };
@@ -70,7 +70,7 @@
     } catch (e) { /* Zahlen sind nur Zusatz */ }
   }
 
-  // Startansicht: ein paar Beispiele mit gemessenem Effekt und hoher Quellenqualität, je Tätigkeit höchstens eines
+  // Startansicht: ein paar Beispiele mit Messwert und hoher Quellenqualität, je Tätigkeit höchstens eines
   function zeigeBeispiele() {
     const technisch = /Precision|Recall|BERT|BLEU|ROUGE|F1|Perplex/i;
     const beispiele = [];
@@ -83,7 +83,7 @@
     });
     if (!beispiele.length) return;
     laneEl.innerHTML = '<section class="gruppen"><section class="gruppe">' +
-      '<div class="gruppe-kopf"><h3 class="gruppe-name">Beispiele mit gemessenem Effekt</h3>' +
+      '<div class="gruppe-kopf"><h3 class="gruppe-name">Beispiele mit Messwert</h3>' +
       '<span class="gruppe-anzahl">' + beispiele.length + " von " + lokaleDaten.length + " Use Cases</span></div>" +
       '<ul class="usecases">' + beispiele.map(useCaseHtml).join("") + "</ul></section></section>";
     setzeStatus("Wählen Sie links Ihre Tätigkeiten und die KI-Aufgaben, die Sie schon nutzen, und zeigen Sie die passenden Vorschläge an. Hier vorab ein paar Beispiele.");
