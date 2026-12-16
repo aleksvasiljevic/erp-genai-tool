@@ -356,3 +356,31 @@
     new IntersectionObserver(function (e) { e[0].isIntersecting ? svg.unpauseAnimations() : svg.pauseAnimations(); }, { threshold: 0 }).observe(hero);
   }
 })();
+
+// Vorschläge öffnen: Klick auf Titel oder freie Fläche klappt die Details auf; Schalter für alle
+(function () {
+  const lane = document.getElementById("lane");
+  if (!lane) return;
+  lane.addEventListener("click", function (e) {
+    const li = e.target.closest(".usecase");
+    if (!li || e.target.closest("summary, a, button, details")) return;
+    if (window.getSelection && String(window.getSelection()).length) return;
+    const d = li.querySelector("details");
+    if (d) d.open = !d.open;
+    aktualisiereAlle();
+  });
+  lane.addEventListener("toggle", aktualisiereAlle, true);
+  const knopf = document.getElementById("alle-details");
+  function alle() { return Array.prototype.slice.call(lane.querySelectorAll("details")); }
+  function aktualisiereAlle() {
+    if (!knopf) return;
+    const l = alle(), offen = l.length > 0 && l.every(function (x) { return x.open; });
+    knopf.textContent = offen ? "Alle Details zuklappen" : "Alle Details aufklappen";
+    knopf.setAttribute("aria-pressed", offen ? "true" : "false");
+  }
+  if (knopf) knopf.addEventListener("click", function () {
+    const l = alle(), offen = l.length > 0 && l.every(function (x) { return x.open; });
+    l.forEach(function (x) { x.open = !offen; });
+    aktualisiereAlle();
+  });
+})();

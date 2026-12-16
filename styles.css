@@ -341,3 +341,16 @@ body { background: transparent; }
 .silk-body { will-change: transform; }
 @media (prefers-reduced-motion: no-preference) { .silk-body { animation: silk-weich 20s ease-in-out infinite alternate; } }
 @keyframes silk-weich { from { transform: translate3d(-2%, 1%, 0) scale(1.02); } to { transform: translate3d(2%, -1.5%, 0) scale(1.06); } }
+
+/* ===== Vorschläge öffnen: deutlicher Auf-/Zuklappen-Knopf ===== */
+.usecase-titel { cursor: pointer; }
+.usecase-titel:hover { text-decoration: underline; text-decoration-color: #666; text-underline-offset: 4px; }
+.usecase details { padding-top: 0; }
+.usecase summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 0; list-style: none; font-weight: 500; }
+.usecase summary::-webkit-details-marker { display: none; }
+.usecase summary::marker { content: ""; }
+.usecase summary::after { content: "+"; flex: none; width: 1.5rem; height: 1.5rem; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--linie-2); border-radius: 4px; font-size: 1.05rem; line-height: 1; color: #ddd; transition: background .15s, color .15s; }
+.usecase summary:hover { text-decoration: none; }
+.usecase summary:hover::after { background: #fff; color: #000; }
+.usecase details[open] summary::after { content: "\2212"; }
+@media print { .usecase summary::after { display: none; } .usecase-titel { cursor: auto; } }
