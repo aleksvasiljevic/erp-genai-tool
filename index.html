@@ -8,9 +8,13 @@
   <meta name="description" content="Use-Case-Finder: Anwendungen generativer KI für den Beratungsalltag funktionaler ERP-Berater, belegt durch 165 bewertete Quellen.">
   <meta name="theme-color" content="#070707">
   <script>
-    // Seite immer oben öffnen (auch nach Neuladen), außer die Adresse enthält einen Sprung (#...)
+    // Seite immer ganz oben öffnen: kein Wiederherstellen der Scrollposition, kein Sprung durch einen alten #-Anker in der Adresse
     try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
-    window.addEventListener("pageshow", function () { if (!location.hash) window.scrollTo(0, 0); });
+    try { if (location.hash) history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    function nachOben() { window.scrollTo(0, 0); }
+    window.addEventListener("DOMContentLoaded", nachOben);
+    window.addEventListener("load", function () { nachOben(); setTimeout(nachOben, 150); });
+    window.addEventListener("pageshow", nachOben);
   </script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Use-Case-Finder: Generative KI im Beratungsalltag">
