@@ -232,3 +232,19 @@ html { scroll-padding-top: 4.5rem; }
 .schritte li { min-height: 8.5rem; }
 @media (max-width: 52rem) { .hero-inhalt, .leiste { padding-left: 1.25rem; padding-right: 1.25rem; } }
 .nav { max-width: 76rem; margin: 0 auto; padding-left: 0; padding-right: 0; } @media (max-width: 52rem) { .nav { padding-left: 1.25rem; padding-right: 1.25rem; } }
+
+/* ===== Finder: Auswahl als Liste, Mehrwert mit Linie ===== */
+.finder .chips { flex-direction: column; flex-wrap: nowrap; gap: 0; border-top: 1px solid var(--linie); }
+.finder .chip { border-bottom: 1px solid var(--linie); }
+.finder .chip span { display: flex; width: 100%; align-items: center; gap: .7rem; padding: .6rem .3rem; border: 0; border-radius: 0; background: transparent; font-size: .875rem; color: #d6d6d6; }
+.finder .chip span::before { content: ""; flex: none; width: 14px; height: 14px; border: 1px solid #6a6a6a; border-radius: 3px; background: transparent; }
+.finder .chip:hover span { background: rgba(255,255,255,.04); border-color: transparent; }
+.finder .chip input:checked + span { background: transparent; color: #fff; font-weight: 500; }
+.finder .chip input:checked + span::before { background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3 7.4l2.6 2.6L11 4.4' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3C/svg%3E") center / 100% no-repeat; border-color: #fff; }
+.finder .chip .chip-zahl { margin-left: auto; opacity: .6; }
+.finder .chip .punkt { display: none; }
+.finder .chip--leer span { border: 0; opacity: .5; }
+.finder .chip--leer span::before { border-style: dashed; }
+.finder .chip--leer:hover span { background: transparent; }
+.finder .chip input:focus-visible + span { outline: 2px solid #fff; outline-offset: -2px; }
+.usecase-mehrwert { padding: .15rem 0 .15rem .9rem; background: none; border-left: 2px solid #3d3d3d; border-radius: 0; }
