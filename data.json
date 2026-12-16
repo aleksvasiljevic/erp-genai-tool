@@ -116,9 +116,9 @@
     "titel": "User Stories, Akzeptanzkriterien und Datenmodelle erzeugen",
     "beschreibung": "Berater nutzen Prompt-Vorlagen, um aus Prozessbeschreibungen und Notizen User Stories, Akzeptanzkriterien und Datenmodell-Entwürfe für Low-Code-Projekte zu erzeugen.",
     "tool": "ChatGPT-4o mit Thinkwise-Richtlinien (Low-Code-Berater fizor)",
-    "mehrwert": "Kein Messwert für den Effekt. Laut Befragung äußern über 50 % der Teilnehmer eine positive Nutzungsabsicht (Selbstauskunft). Zeitwerte nicht genannt.",
+    "mehrwert": "Kein Messwert für den Effekt. Laut Befragung äußern über 50 % der Teilnehmenden eine positive Nutzungsabsicht (Selbstauskunft). Zeitwerte nicht genannt.",
     "quelle": "Spijkman et al. (2025). LLM-Assisted Requirements Engineering in Agile MDD: Industry Insights and Validation. IEEE RE.",
-    "beleg": "ohne",
+    "beleg": "einschaetzung",
     "qualitaet": "hoch"
   },
   {
@@ -553,7 +553,7 @@
     "beschreibung": "In 14 Interviews mit IT-Beratern und 6 KI-Experten werden zeitaufwendige Beratertätigkeiten gesammelt. Als Machbarkeitsstudie erzeugt ChatGPT-4o aus einem Buchhaltungssystem User Stories. Ein Fachexperte schätzt den Aufwand dafür 80–90 % geringer ein. Keine Messung.",
     "tool": "ChatGPT-4o (laut Quelle)",
     "mehrwert": "Zeit: Fachexperte schätzt 80–90 % weniger Aufwand für User Stories (Einschätzung, S. 98).",
-    "quelle": "Jehnert, M., Meyer, C., & Sandkuhl, K. (2025). Interview Study to Determine the Potential of Large Language Model Usage in IT-Consultancy. In Business Information Systems (BIS 2025). Lecture Notes in Business Information Processing. Springer. https://doi.org/10.1007/978-3-031-94193-1_7",
+    "quelle": "Jehnert, M., Meyer, C., & Sandkuhl, K. (2025). Interview Study to Determine the Potential of Large Language Model Usage in IT-Consultancy. In Business Information Systems (BIS 2025). Lecture Notes in Business Information Processing. Springer. https://doi.org/10.1007/978-3-031-94193-1_7",
     "beleg": "einschaetzung",
     "qualitaet": "hoch"
   },
@@ -879,7 +879,7 @@
     "beschreibung": "Ein Senior Process Consultant entwickelt einen Meta-Prompt für ChatGPT-4, der Referenzmodelle für Geschäftsprozesse liefert (Beispiel Dienstreise beantragen). Nur ein Prozess, eine Person bewertet.",
     "tool": "ChatGPT-4 (laut Quelle)",
     "mehrwert": "Kein Messwert für Zeit oder Kosten. Selbstbewertung des Autors: einfacher Prompt 1/6/3, Meta-Prompt 10/9/9 von 10 (Tab. 8, S. 326).",
-    "quelle": "Piller, C. (2025). Meta-prompt Engineering in ChatGPT-4 for AI-Generated BPM Reference Models. In Communications in Computer and Information Science (Vol. 2206). Springer. https://doi.org/10.1007/978-3-031-72041-3_22",
+    "quelle": "Piller, C. (2025). Meta-prompt Engineering in ChatGPT-4 for AI-Generated BPM Reference Models. In Communications in Computer and Information Science (Vol. 2206). Springer. https://doi.org/10.1007/978-3-031-72041-3_22",
     "beleg": "einschaetzung",
     "qualitaet": "mittel"
   },
@@ -973,7 +973,7 @@
     "taetigkeit": "recherche",
     "kiAufgabe": "Textgenerierung",
     "titel": "Tabellendaten per Frage in normaler Sprache analysieren",
-    "beschreibung": "Ein feinabgestimmtes Mistral-7B erzeugt aus Fragen in normaler Sprache Pandas-Code zur Analyse von Geschäftsdaten. Test mit fünf Kaggle-Datensätzen mit je zehn Fragen, ein Datenexperte prüft die Ergebnisse. Zielgruppe sind Mitarbeiter in der Finanzanalyse, keine Berater. Für schwierige Finanzaufgaben ungeeignet.",
+    "beschreibung": "Ein feinabgestimmtes Mistral-7B erzeugt aus Fragen in normaler Sprache Pandas-Code zur Analyse von Geschäftsdaten. Test mit fünf Kaggle-Datensätzen mit je zehn Fragen, ein Datenexperte prüft die Ergebnisse. Zielgruppe sind Mitarbeitende in der Finanzanalyse, keine Berater. Für schwierige Finanzaufgaben ungeeignet.",
     "tool": "Mistral-7B, feinabgestimmt (laut Quelle)",
     "mehrwert": "Kein Zeitwert. Qualität: Genauigkeit 0,6 (nur Feinabstimmung) und 0,72 mit DPO (Tab. I, S. 4).",
     "quelle": "Nirusanan, T., Prasanth, S., Banujan, K., & Kumara, S. (2024). Refining large language models for tabular data analysis in business domain by laymen text. In 2024 International Research Conference on Smart Computing and Systems Engineering (SCSE). IEEE. https://doi.org/10.1109/SCSE61872.2024.10550809",
@@ -1334,7 +1334,7 @@
     "tool": "LLMs allgemein (laut Quelle)",
     "mehrwert": "Kein Messwert. Knapp 70 % wünschen sich Automatisierung (PDF-S. 12).",
     "quelle": "Brachman, M., El-Ashry, A., Dugan, C. & Geyer, W. (2025). Current and Future Use of Large Language Models for Knowledge Work. Proceedings of the ACM on Human-Computer Interaction. https://doi.org/10.1145/3757403",
-    "beleg": "ohne",
+    "beleg": "einschaetzung",
     "qualitaet": "hoch"
   },
   {
