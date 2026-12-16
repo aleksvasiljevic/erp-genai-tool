@@ -116,6 +116,79 @@
     liveEl.textContent = (n === null || !auswahl.genutzt.length) ? "" : "Aktuell: " + n + (n === 1 ? " Vorschlag" : " Vorschläge") + " ausgeblendet.";
   }
 
+  // Anonyme Speicherung: nur mit Einwilligung, nur wenn SAMMEL_URL gesetzt ist. Fehler bleiben still.
+  function sendeAuswahl(auswahl, anzahl) {
+    if (!cfg.SAMMEL_URL) return;
+    const box = form.querySelector("input[name=einwilligung]");
+    if (!box || !box.checked) return;
+    try {
+      fetch(cfg.SAMMEL_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          datum: new Date().toISOString().slice(0, 10),
+          taetigkeiten: auswahl.taetigkeiten,
+          kiAufgaben: auswahl.genutzt,
+          anzahl: anzahl
+        }),
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+        keepalive: true
+      }).catch(function () {});
+    } catch (e) { /* ignorieren */ }
+  }
+
+  function initSammlung() {
+    if (!cfg.SAMMEL_URL) return;
+    const feld = document.getElementById("einwilligung");
+    if (feld) feld.hidden = false;
+    const aus = document.getElementById("ds-aus"), an = document.getElementById("ds-an");
+    if (aus) aus.hidden = true;
+    if (an) an.hidden = false;
+  }
+  initSammlung();
+
+  // Ergebnisliste kopieren oder drucken (nur nach einer Suche mit Treffern sichtbar)
+  function zeigeWerkzeuge(an) {
+    const w = document.getElementById("werkzeuge");
+    if (w) w.hidden = !an;
+    const s = document.getElementById("werkzeug-status");
+    if (s) s.textContent = "";
+  }
+  function listeAlsText() {
+    const zeilen = [];
+    laneEl.querySelectorAll(".gruppe").forEach(function (g) {
+      zeilen.push(g.querySelector(".gruppe-name").textContent.toUpperCase(), "");
+      g.querySelectorAll(".usecase").forEach(function (li) {
+        const et = Array.prototype.map.call(li.querySelectorAll(".etikett"), function (e) { return e.textContent.trim(); }).join(", ");
+        zeilen.push("- " + li.querySelector(".usecase-titel").textContent.trim() + " (" + et + ")");
+        zeilen.push("  Mehrwert: " + li.querySelector(".usecase-mehrwert").textContent.replace("Mehrwert", "").trim());
+        const q = li.querySelector(".detail--quelle");
+        if (q) zeilen.push("  Quelle: " + q.textContent.replace("Quelle", "").trim());
+        zeilen.push("");
+      });
+    });
+    return zeilen.join("\n").trim();
+  }
+  function initWerkzeuge() {
+    const k = document.getElementById("kopieren"), d = document.getElementById("drucken"), s = document.getElementById("werkzeug-status");
+    if (!k || !d) return;
+    k.addEventListener("click", function () {
+      const text = listeAlsText();
+      const fertig = function (ok) { s.textContent = ok ? "Kopiert." : "Kopieren nicht möglich. Bitte die Liste markieren und mit Strg+C kopieren."; };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { fertig(true); }, function () { fertig(false); });
+      else fertig(false);
+    });
+    d.addEventListener("click", function () { window.print(); });
+    window.addEventListener("beforeprint", function () { laneEl.querySelectorAll("details").forEach(function (x) { x.open = true; }); });
+  }
+  initWerkzeuge();
+  zuruecksetzenWerkzeuge();
+  function zuruecksetzenWerkzeuge() {
+    const r = document.getElementById("zuruecksetzen");
+    if (r) r.addEventListener("click", function () { zeigeWerkzeuge(false); });
+  }
+
   async function beimAbsenden(event) {
     event.preventDefault();
     const auswahl = leseAuswahl();
@@ -132,6 +205,8 @@
       if (treffer.length > 1) text += " Sortiert nach Beleg, dann nach Quellenqualität.";
       if (aus) text += " " + aus + (aus === 1 ? " weiterer ist" : " weitere sind") + " ausgeblendet, weil Sie " + liste(auswahl.genutzt) + " bereits nutzen.";
       setzeStatus(text);
+      sendeAuswahl(auswahl, treffer.length);
+      zeigeWerkzeuge(treffer.length > 0);
       if (window.matchMedia("(max-width: 52rem)").matches) statusEl.scrollIntoView({ behavior: "smooth", block: "start" });
     } catch (err) {
       console.error(err);

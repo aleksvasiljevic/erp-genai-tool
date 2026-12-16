@@ -3,6 +3,10 @@ window.APP_CONFIG = {
   // Leer lassen: Die App liest lokal aus data.json. Mit AWS: Invoke-URL des API Gateway eintragen.
   API_URL: "",
 
+  // Anonyme Speicherung der Auswahl (nur mit Einwilligung). Leer lassen: nichts wird gespeichert und
+  // die Einwilligungs-Checkbox bleibt unsichtbar. Mit AWS: Invoke-URL der Route POST /auswahl eintragen.
+  SAMMEL_URL: "",
+
   // Tätigkeiten. Die id muss in data.json bei "taetigkeit" stehen.
   TAETIGKEITEN: [
     { id: "workshop", name: "Workshop" },

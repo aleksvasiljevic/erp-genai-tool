@@ -180,3 +180,18 @@ summary:hover { text-decoration: underline; }
   @keyframes hoch-ein { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   @keyframes weich-ein { from { opacity: 0; } to { opacity: 1; } }
 }
+[hidden] { display: none !important; }
+
+.werkzeuge { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 0 0 1.25rem; }
+.werkzeug { padding: .5rem 1rem; border: 1px solid var(--linie-2); border-radius: 999px; background: transparent; color: var(--weiss); font: 500 .875rem var(--schrift); cursor: pointer; transition: background .15s, border-color .15s; }
+.werkzeug:hover { background: rgba(255,255,255,.08); border-color: #666; }
+.werkzeug-status { font-size: .875rem; color: var(--grau-h); }
+@media print {
+  body { background: #fff; color: #000; }
+  .nav, .hero, #projekt, #ablauf, .finder, .werkzeuge, .fuss, .recht, #methodik, .bereich-kopf { display: none !important; }
+  .layout { display: block; opacity: 1 !important; transform: none !important; }
+  .usecase { break-inside: avoid; background: #fff !important; border: 1px solid #999 !important; color: #000 !important; box-shadow: none !important; }
+  .usecase *, .gruppe-name, .status { color: #000 !important; background: transparent !important; }
+  .usecase-kz b { color: #000 !important; }
+  details > * { display: block; }
+}

@@ -68,6 +68,11 @@
           <legend>Anzeige</legend>
           <div class="chips"><label class="chip"><input type="checkbox" name="nurmesswert" value="1"><span>Nur Vorschläge mit Messwert</span></label></div>
         </fieldset>
+        <fieldset class="feld" id="einwilligung" hidden>
+          <legend>Teilnahme an der Auswertung</legend>
+          <div class="chips"><label class="chip"><input type="checkbox" name="einwilligung" value="1"><span>Meine Auswahl anonym speichern</span></label></div>
+          <p class="feld-hinweis">Freiwillig. Gespeichert werden Datum, Tätigkeiten, KI-Aufgaben und Zahl der Vorschläge, ohne IP-Adresse und ohne Cookies. Mehr unter <a href="#datenschutz">Datenschutz</a>.</p>
+        </fieldset>
         <button type="submit" class="absenden">Vorschläge anzeigen <span aria-hidden="true">→</span></button>
         <button type="button" id="zuruecksetzen" class="zurueck">Auswahl zurücksetzen</button>
       </form>
@@ -75,6 +80,11 @@
       <section class="ergebnis" aria-labelledby="ergebnis-titel">
         <h2 id="ergebnis-titel" class="visuell-versteckt">Ergebnis</h2>
         <p id="status" class="status" role="status" aria-live="polite"></p>
+        <div id="werkzeuge" class="werkzeuge" hidden>
+          <button type="button" id="kopieren" class="werkzeug">Liste kopieren</button>
+          <button type="button" id="drucken" class="werkzeug">Drucken oder als PDF speichern</button>
+          <span id="werkzeug-status" class="werkzeug-status" role="status" aria-live="polite"></span>
+        </div>
         <div id="lane" class="lane"></div>
       </section>
     </div>
@@ -102,7 +112,8 @@
     </div>
     <div class="recht-spalte" id="datenschutz">
       <h3>Datenschutz</h3>
-      <p>Diese Seite setzt keine Cookies, nutzt keine Analyse- oder Tracking-Dienste und speichert keine Eingaben. Ihre Auswahl wird nur in Ihrem Browser verarbeitet. Schriftarten und Daten werden von dieser Seite selbst geladen. Die Seite wird über GitHub Pages (GitHub Inc., USA) bereitgestellt. Dabei verarbeitet der Hosting-Anbieter technisch bedingt Ihre IP-Adresse in Server-Logfiles.</p>
+      <p id="ds-aus">Diese Seite setzt keine Cookies, nutzt keine Analyse- oder Tracking-Dienste und speichert keine Eingaben. Ihre Auswahl wird nur in Ihrem Browser verarbeitet. Schriftarten und Daten werden von dieser Seite selbst geladen. Die Seite wird über GitHub Pages (GitHub Inc., USA) bereitgestellt. Dabei verarbeitet der Hosting-Anbieter technisch bedingt Ihre IP-Adresse in Server-Logfiles.</p>
+      <p id="ds-an" hidden>Diese Seite setzt keine Cookies und nutzt keine Analyse- oder Tracking-Dienste. Ihre Auswahl wird in Ihrem Browser verarbeitet. Nur wenn Sie das Kästchen „Meine Auswahl anonym speichern“ aktivieren, wird beim Klick auf „Vorschläge anzeigen“ zusätzlich Folgendes gespeichert: das Datum, die gewählten Tätigkeiten, die markierten KI-Aufgaben und die Zahl der angezeigten Vorschläge. IP-Adressen, Cookies und andere Kennungen werden nicht gespeichert, ein Rückschluss auf Sie ist nicht möglich. Die Daten liegen bei Amazon Web Services in Frankfurt (Region eu-central-1) und dienen ausschließlich der Auswertung im Rahmen einer Bachelorarbeit an der TH Köln. Nach Abschluss der Bachelorarbeit werden sie gelöscht. Die Teilnahme ist freiwillig; ohne Häkchen wird nichts gespeichert. Schriftarten und Daten werden von dieser Seite selbst geladen. Die Seite wird über GitHub Pages (GitHub Inc., USA) bereitgestellt. Dabei verarbeiten der Hosting-Anbieter und AWS technisch bedingt Ihre IP-Adresse kurzzeitig in Server-Logfiles.</p>
     </div>
   </section>
 
