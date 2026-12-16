@@ -180,7 +180,15 @@
       else fertig(false);
     });
     d.addEventListener("click", function () { window.print(); });
-    window.addEventListener("beforeprint", function () { laneEl.querySelectorAll("details").forEach(function (x) { x.open = true; }); });
+    let geoeffnet = [];
+    window.addEventListener("beforeprint", function () {
+      geoeffnet = [];
+      laneEl.querySelectorAll("details").forEach(function (x) { if (!x.open) { x.open = true; geoeffnet.push(x); } });
+    });
+    window.addEventListener("afterprint", function () {
+      geoeffnet.forEach(function (x) { x.open = false; });
+      geoeffnet = [];
+    });
   }
   initWerkzeuge();
   zuruecksetzenWerkzeuge();
