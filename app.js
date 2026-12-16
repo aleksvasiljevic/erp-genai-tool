@@ -65,8 +65,28 @@
         }
       });
       zeigeLanes(cfg.TAETIGKEITEN.map(function (t) { return t.id; }), []);
+      zeigeBeispiele();
       aktualisiereLive();
     } catch (e) { /* Zahlen sind nur Zusatz */ }
+  }
+
+  // Startansicht: ein paar Beispiele mit gemessenem Effekt und hoher Quellenqualität, je Tätigkeit höchstens eines
+  function zeigeBeispiele() {
+    const technisch = /Precision|Recall|BERT|BLEU|ROUGE|F1|Perplex/i;
+    const beispiele = [];
+    cfg.TAETIGKEITEN.forEach(function (t) {
+      if (beispiele.length >= 4) return;
+      const u = lokaleDaten.find(function (x) {
+        return x.taetigkeit === t.id && x.beleg === "gemessen" && x.qualitaet === "hoch" && !technisch.test(x.mehrwert);
+      });
+      if (u) beispiele.push(u);
+    });
+    if (!beispiele.length) return;
+    laneEl.innerHTML = '<section class="gruppen"><section class="gruppe">' +
+      '<div class="gruppe-kopf"><h3 class="gruppe-name">Beispiele mit gemessenem Effekt</h3>' +
+      '<span class="gruppe-anzahl">' + beispiele.length + " von " + lokaleDaten.length + " Use Cases</span></div>" +
+      '<ul class="usecases">' + beispiele.map(useCaseHtml).join("") + "</ul></section></section>";
+    setzeStatus("Wählen Sie links Ihre Tätigkeiten und die KI-Aufgaben, die Sie schon nutzen, und zeigen Sie die passenden Vorschläge an. Hier vorab ein paar Beispiele.");
   }
 
   function leseAuswahl() {
