@@ -185,7 +185,9 @@
     const qHtml = u.qualitaet ? '<span class="etikett quali quali--' + esc(u.qualitaet) + '" title="' + esc(QUALI[u.qualitaet] || "") + '">Quelle ' + esc(u.qualitaet) + "</span>" : "";
     const satz = ersterSatz(u.beschreibung);
     const mehr = satz.length < String(u.beschreibung).trim().length;
-    return '<li class="usecase" data-aufgabe="' + esc(aufgabeKlasse(u.kiAufgabe)) + '">' +
+    const kz = (cfg.KENNZAHLEN || {})[u.id];
+    const kzHtml = kz ? '<div class="usecase-kz"><b>' + esc(kz.wert) + "</b><span>" + esc(kz.text) + "</span></div>" : "";
+    return '<li class="usecase" data-aufgabe="' + esc(aufgabeKlasse(u.kiAufgabe)) + '">' + kzHtml +
       '<div class="usecase-etiketten"><span class="etikett aufgabe"><i class="punkt" aria-hidden="true"></i>' + esc(u.kiAufgabe) + "</span>" + belegHtml + qHtml + "</div>" +
       '<h4 class="usecase-titel">' + esc(u.titel) + "</h4>" +
       '<div class="usecase-mehrwert"><span class="label">Mehrwert</span>' + esc(u.mehrwertKurz || u.mehrwert) + "</div>" +
@@ -203,4 +205,3 @@
   function setzeStatus(text, fehler) { statusEl.textContent = text; statusEl.classList.toggle("status--fehler", Boolean(fehler)); }
   function esc(w) { return String(w == null ? "" : w).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
 })();
-

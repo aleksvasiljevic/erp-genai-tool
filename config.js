@@ -17,5 +17,13 @@ window.APP_CONFIG = {
     { id: "loesungssuche", name: "Lösungssuche" }
   ],
 
-  KI_AUFGABEN: ["Informationsextraktion","Textgenerierung","Zusammenfassung","Klassifikation","Prognose","Dialogassistenz"]
+  KI_AUFGABEN: ["Informationsextraktion","Textgenerierung","Zusammenfassung","Klassifikation","Prognose","Dialogassistenz"],
+
+  // Große Kennzahl auf der Karte (nur Zahlen, die so im Mehrwert-Text der Quelle stehen)
+  KENNZAHLEN: {
+    "uc-015": { wert: "80 %", text: "der Anforderungen erfasst" },
+    "uc-047": { wert: "\u221211 %", text: "gelesene Einzelmails" },
+    "uc-003": { wert: "\u221240 %", text: "Entwicklungsaufwand" },
+    "uc-012": { wert: "\u221279 %", text: "Kosten je Folgeabfrage" }
+  }
 };
