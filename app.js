@@ -333,3 +333,15 @@
     }
   })();
 })();
+
+(function () {
+  const leiste = document.getElementById("nav-fix");
+  if (!leiste) return;
+  let an = false;
+  function pruefe() {
+    const soll = window.scrollY > 520;
+    if (soll !== an) { an = soll; leiste.classList.toggle("an", an); }
+  }
+  window.addEventListener("scroll", pruefe, { passive: true });
+  pruefe();
+})();
