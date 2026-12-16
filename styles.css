@@ -328,3 +328,16 @@ body { background: transparent; }
 .abschnitt::before { background: radial-gradient(ellipse 42% 40% at 50% 50%, rgba(255,255,255,.075), transparent 100%); }
 #ablauf::before { background: radial-gradient(ellipse 42% 40% at 85% 50%, rgba(255,255,255,.075), transparent 100%); }
 #projekt::before { background: radial-gradient(ellipse 42% 40% at 15% 50%, rgba(255,255,255,.075), transparent 100%); }
+.wave path { vector-effect: non-scaling-stroke; }
+
+/* ===== Startbereich: weiche Seidenform statt Linienwelle ===== */
+.wave { opacity: 1; }
+.silk-drift { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) { .silk-drift { animation: silk-drift 22s ease-in-out infinite alternate; } }
+@keyframes silk-drift { from { transform: translate3d(-1.5%, 0, 0) scale(1); } to { transform: translate3d(1.5%, -1.5%, 0) scale(1.03); } }
+@media (max-width: 52rem) { .wave { opacity: .55; } .hero-text { text-shadow: 0 0 12px #000; } }
+
+
+.silk-body { will-change: transform; }
+@media (prefers-reduced-motion: no-preference) { .silk-body { animation: silk-weich 20s ease-in-out infinite alternate; } }
+@keyframes silk-weich { from { transform: translate3d(-2%, 1%, 0) scale(1.02); } to { transform: translate3d(2%, -1.5%, 0) scale(1.06); } }

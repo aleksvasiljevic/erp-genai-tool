@@ -345,3 +345,14 @@
   window.addEventListener("scroll", pruefe, { passive: true });
   pruefe();
 })();
+
+// Seidenform: Animation nur, wenn Bewegung erlaubt ist und der Startbereich sichtbar ist
+(function () {
+  const svg = document.querySelector(".hero .silk-lines");
+  const hero = document.querySelector(".hero");
+  if (!svg || !svg.pauseAnimations) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { svg.pauseAnimations(); svg.setCurrentTime(0); return; }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (e) { e[0].isIntersecting ? svg.unpauseAnimations() : svg.pauseAnimations(); }, { threshold: 0 }).observe(hero);
+  }
+})();
