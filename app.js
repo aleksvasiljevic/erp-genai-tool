@@ -23,7 +23,7 @@
 
   formularAufbauen();
   zeigeLanes([], []);
-  setzeStatus("Wählen Sie links Ihre Ausgangslage und zeigen Sie die passenden Vorschläge an.");
+  setzeStatus("Wählen Sie Ihre Tätigkeiten, die passenden Vorschläge erscheinen sofort.");
   zaehleVorab();
   form.addEventListener("submit", function (e) { e.preventDefault(); zeigeErgebnis({ senden: true, scrollen: true }); });
   form.addEventListener("change", function (e) {
@@ -38,7 +38,7 @@
     aktualisiereLive();
     zeigeLanes(cfg.TAETIGKEITEN.map(function (t) { return t.id; }), []);
     if (lokaleDaten) zeigeBeispiele();
-    else setzeStatus("Wählen Sie links Ihre Ausgangslage und zeigen Sie die passenden Vorschläge an.");
+    else setzeStatus("Wählen Sie Ihre Tätigkeiten, die passenden Vorschläge erscheinen sofort.");
   });
 
   function formularAufbauen() {
@@ -71,8 +71,8 @@
         if (n === 0) {
           chip.classList.add("chip--leer");
           chip.querySelector("input").disabled = true;
-          chip.title = "In der Literaturrecherche wurde keine Anwendung zu dieser KI-Aufgabe gefunden.";
-          el.textContent = "keine Use Cases gefunden";
+          chip.title = "Zu dieser KI-Aufgabe gibt es noch keinen Vorschlag.";
+          el.textContent = "keine Vorschläge";
         } else {
           el.textContent = n;
         }
@@ -96,10 +96,10 @@
     });
     if (!beispiele.length) return;
     laneEl.innerHTML = '<section class="gruppen"><section class="gruppe">' +
-      '<div class="gruppe-kopf"><h3 class="gruppe-name">Beispiele mit Messwert</h3>' +
-      '<span class="gruppe-anzahl">' + beispiele.length + " von " + lokaleDaten.length + " Use Cases</span></div>" +
+      '<div class="gruppe-kopf"><h3 class="gruppe-name">Beispiele</h3>' +
+      '<span class="gruppe-anzahl">' + beispiele.length + " von " + lokaleDaten.length + " Vorschlägen</span></div>" +
       '<ul class="usecases">' + beispiele.map(useCaseHtml).join("") + "</ul></section></section>";
-    setzeStatus("Wählen Sie links Ihre Tätigkeiten und die KI-Aufgaben, die Sie schon nutzen. Die passenden Vorschläge erscheinen sofort. Hier vorab ein paar Beispiele.");
+    setzeStatus("Hier vorab ein paar Beispiele. Ihre Vorschläge erscheinen, sobald Sie etwas auswählen.");
   }
 
   function leseAuswahl() {
@@ -245,10 +245,10 @@
       zeigeLanes(auswahl.taetigkeiten, treffer);
       const aus = zaehleAusgeblendet(auswahl);
       let text = treffer.length === 0
-        ? "Für diese Auswahl gibt es keine weiteren Vorschläge. Wählen Sie weniger bereits genutzte KI-Aufgaben."
+        ? "Für diese Auswahl gibt es keine neuen Vorschläge. Nehmen Sie eine genutzte KI-Aufgabe heraus oder wählen Sie weitere Tätigkeiten."
         : treffer.length + (treffer.length === 1 ? " Vorschlag passt" : " Vorschläge passen") + " zu Ihrer Auswahl.";
       if (auswahl.nurMesswert) text += " Es werden nur Vorschläge mit Messwert gezeigt.";
-      if (treffer.length > 1) text += " Sortiert nach Beleg, dann nach Quellenqualität.";
+      if (treffer.length > 1) text += " Gut belegte stehen oben.";
       if (aus) text += " " + aus + (aus === 1 ? " weiterer ist" : " weitere sind") + " ausgeblendet, weil Sie " + liste(auswahl.genutzt) + " bereits nutzen.";
       setzeStatus(text);
       if (opt.senden) sendeAuswahl(auswahl, treffer.length);
@@ -315,13 +315,12 @@
   function useCaseHtml(u) {
     const b = BELEG[u.beleg];
     const belegHtml = b ? '<span class="etikett beleg beleg--' + esc(u.beleg) + '" title="' + esc(b.titel) + '">' + esc(b.text) + "</span>" : "";
-    const qHtml = u.qualitaet ? '<span class="etikett quali quali--' + esc(u.qualitaet) + '" title="' + esc(QUALI[u.qualitaet] || "") + '">Quelle ' + esc(u.qualitaet) + "</span>" : "";
     const satz = ersterSatz(u.beschreibung);
     const mehr = satz.length < String(u.beschreibung).trim().length;
     const kz = (cfg.KENNZAHLEN || {})[u.id];
     const kzHtml = kz ? '<div class="usecase-kz"><b>' + esc(kz.wert) + "</b><span>" + esc(kz.text) + "</span></div>" : "";
     return '<li class="usecase" data-aufgabe="' + esc(aufgabeKlasse(u.kiAufgabe)) + '">' + kzHtml +
-      '<div class="usecase-etiketten"><span class="etikett aufgabe"><i class="punkt" aria-hidden="true"></i>' + esc(u.kiAufgabe) + "</span>" + belegHtml + qHtml + "</div>" +
+      '<div class="usecase-etiketten"><span class="etikett aufgabe"><i class="punkt" aria-hidden="true"></i>' + esc(u.kiAufgabe) + "</span>" + belegHtml + "</div>" +
       '<h4 class="usecase-titel">' + esc(u.titel) + "</h4>" +
       '<div class="usecase-mehrwert"><span class="label">Mehrwert</span>' + esc(u.mehrwertKurz || u.mehrwert) + "</div>" +
       '<div class="usecase-so"><span class="label">So geht es</span>' + esc(satz) + "</div>" +
@@ -329,7 +328,7 @@
       (mehr ? '<p class="detail"><span class="label">Weiter im Ablauf</span>' + esc(String(u.beschreibung).trim().slice(satz.length).trim()) + "</p>" : "") +
       '<p class="detail"><span class="label">Tool</span>' + esc(u.tool) + "</p>" +
       (u.mehrwertKurz ? '<p class="detail"><span class="label">Fachwerte aus der Quelle</span>' + esc(u.mehrwert) + "</p>" : "") +
-      '<p class="detail detail--quelle"><span class="label">Quelle</span>' + esc(u.quelle) + "</p></details></li>";
+      '<p class="detail detail--quelle"><span class="label">Quelle</span>' + esc(u.quelle) + (u.qualitaet ? ' <span class="quali-text">(Quellenqualität ' + esc(u.qualitaet) + ")</span>" : "") + "</p></details></li>";
   }
 
   function liste(a) { return a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " und " + a[a.length - 1]; }
@@ -348,7 +347,7 @@
         if (e.isIntersecting) { e.target.classList.add("sichtbar"); einblenden.unobserve(e.target); }
       });
     }, { threshold: 0.08 });
-    document.querySelectorAll(".abschnitt, .bereich-kopf, .layout, .fuss, .recht").forEach(function (el) {
+    document.querySelectorAll(".layout, .recht").forEach(function (el) {
       el.classList.add("vor");
       einblenden.observe(el);
     });
