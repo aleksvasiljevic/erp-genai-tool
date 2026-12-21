@@ -384,3 +384,12 @@ body { background: transparent; }
   .finder .aktionen { position: static; margin: 0; padding: 0; background: none; }
 }
 @media print { .kopf { border: 0; background: none; } .kopf-text { display: none; } }
+
+/* Bewegter Hintergrund im Kopf */
+.hero.kopf { min-height: 24rem; justify-content: center; }
+.kopf .kopf-innen { position: relative; z-index: 2; width: 100%; box-sizing: border-box; }
+.kopf .kopf-text { text-shadow: 0 0 12px #000; }
+@media (max-width: 52rem) { .hero.kopf { min-height: 22rem; } }
+@media print { .hero.kopf { min-height: 0; } .kopf .wave, .hero.kopf::after { display: none; } }
+.kopf .kopf-text { color: #d8d8d8; text-shadow: 0 1px 3px #000, 0 0 14px #000; }
+@media (max-width: 52rem) { .hero.kopf .wave { opacity: .4 !important; } }
